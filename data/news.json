@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-28 01:47 UTC",
-  "tone": "MIXED",
-  "summary": "News is mixed across the main market and macro themes. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
+  "updated_at": "2026-11-30 19:50 UTC",
+  "tone": "CAUTIOUS / RISK-OFF",
+  "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
     "Bloomberg",
     "Financial Times",
@@ -9,39 +9,39 @@
   ],
   "articles": [
     {
-      "title": "UK stocks fall as banks, miners track Wall Street selloff - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTW1VcFBpakVFWW8xQ3dPdGNtZFRQRGJuX2tmOTVZOHBsa2hvQ3hkNHMwVmJvNmo1eHlxd0xkV2xDSFpuSGZqX2hUMWxQUV9xdVl5WTNfOXFRYnRYRGlKcF9xajludy1FQjY3R1dFT2pjYkEyXzRnYkd5amRiSDA4QkZyeFR3N0NKUGZsbDV2SW0xS085Qzl4bHdFSW1HNEVrX0hvbE5HUmo1QQ?oc=5",
-      "published": "Wed, 25 Nov 2026 17:20:52 GMT",
+      "title": "European stocks end higher on easing tariff fears, ECB leadership continuity - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWDAyOS03ZTA0ZzRTRmR6d2diZDJ5X0V0ejhjSlg1MzhMaTlCNU1LNTBCYVlJS2VhVV9USmNxYnNGYk9CaTdYckN1NVBZLWNKQm9BYXB5SEpNYVMyN3hzbFRjaExPY3piakNDakM1Qm1NSDJ1MFJLZzF3NGN5TFVCYThrYmNzZFhyVzN1bVBhaXh6a2t4cUxNQzBGUnpWVVFxb1l2cFR5WE1UZ0tvUEpDcw?oc=5",
+      "published": "Thu, 26 Nov 2026 17:43:00 GMT",
       "source": "Reuters",
       "source_group": "Reuters"
     },
     {
-      "title": "Gold Rises as Rebound in Tech Stocks Helps Revive Risk Appetite",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-26/gold-steadies-as-fed-rate-path-and-ai-stocks-frame-volatile-week",
-      "published": "Thu, 26 Nov 2026 23:53:35 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
-    },
-    {
-      "title": "92 Labour MPs call for Rosebank oilfield to be rejected",
-      "link": "https://www.ft.com/content/76befc28-cba3-4c9b-bdc3-cced4b304ab1?syn-25a6b1a6=1",
-      "published": "Fri, 27 Nov 2026 10:21:13 GMT",
+      "title": "UK arm of Iran’s Bank Sepah collapses after being hit by sanctions",
+      "link": "https://www.ft.com/content/2b010518-3995-462e-833e-642a52798292?syn-25a6b1a6=1",
+      "published": "Mon, 30 Nov 2026 12:14:14 GMT",
       "source": "Financial Times",
       "source_group": "Financial Times"
     },
     {
-      "title": "Venezuelan oil magnate defends contentious deal with Trump",
-      "link": "https://www.ft.com/content/2586bde3-a1e1-463c-b5fc-0775e8512d28?syn-25a6b1a6=1",
-      "published": "Fri, 27 Nov 2026 05:01:01 GMT",
+      "title": "Stocks Get Tech Lift as AI Rally Picks Up Steam: Markets Wrap",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-29/stock-market-today-dow-s-p-live-updates",
+      "published": "Sun, 29 Nov 2026 22:03:00 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
+    },
+    {
+      "title": "Scottish Mortgage warns of ‘fraudulent’ liquidation notice",
+      "link": "https://www.ft.com/content/4e7885bb-3076-4d5c-b822-a2306ccab97c?syn-25a6b1a6=1",
+      "published": "Mon, 30 Nov 2026 16:57:21 GMT",
       "source": "Financial Times",
       "source_group": "Financial Times"
     },
     {
-      "title": "Treasuries Drop as Stock Rise Saps Demand for Haven Bonds",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-27/treasuries-retreat-as-gains-in-equities-sap-demand-for-havens",
-      "published": "Fri, 27 Nov 2026 02:43:08 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
+      "title": "Iran’s currency falls to record low",
+      "link": "https://www.ft.com/content/ec74a5d7-9f38-4332-9ce8-9df6cebfbd96?syn-25a6b1a6=1",
+      "published": "Mon, 30 Nov 2026 13:19:59 GMT",
+      "source": "Financial Times",
+      "source_group": "Financial Times"
     }
   ]
 }
