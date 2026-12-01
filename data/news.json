@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 05:20 UTC",
+  "updated_at": "2026-12-01 08:51 UTC",
   "tone": "CAUTIOUS / RISK-OFF",
   "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
@@ -16,30 +16,30 @@
       "source_group": "Reuters"
     },
     {
-      "title": "UK arm of Iran’s Bank Sepah collapses after being hit by sanctions",
-      "link": "https://www.ft.com/content/2b010518-3995-462e-833e-642a52798292?syn-25a6b1a6=1",
-      "published": "Mon, 30 Nov 2026 12:14:14 GMT",
+      "title": "Major Indian Refiner Stands by Mideast Oil Suppliers Despite War",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-01/major-indian-refiner-stands-by-mideast-oil-suppliers-despite-war",
+      "published": "Tue, 01 Dec 2026 08:45:02 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
+    },
+    {
+      "title": "Kevin Warsh and the ghost of Christmas past",
+      "link": "https://www.ft.com/content/2f6f5cea-7c08-493d-8760-a67393257974?syn-25a6b1a6=1",
+      "published": "Tue, 01 Dec 2026 06:30:08 GMT",
       "source": "Financial Times",
       "source_group": "Financial Times"
     },
     {
-      "title": "Chinese LGFV Offers Higher Yield After Bond Sale Falls Through",
+      "title": "Top Economists See Bigger India Rate Hike on GDP, Inflation",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-01/top-economists-see-bigger-india-rate-hike-on-growth-inflation",
+      "published": "Tue, 01 Dec 2026 05:59:14 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
+    },
+    {
+      "title": "Chinese LGFV Offers Higher Yield After Bond Sale Falters",
       "link": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-lgfv-offers-higher-yield-after-bond-sale-falls-through",
       "published": "Tue, 01 Dec 2026 04:49:52 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
-    },
-    {
-      "title": "Asia Extends AI Trade Rebound; Nvidia’s Huang to Face US Congress",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-01/the-asia-trade-12-1-2026-video",
-      "published": "Tue, 01 Dec 2026 04:19:49 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
-    },
-    {
-      "title": "Wheat Rebounds as Black Sea Disruptions Offset Weak US Exports",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-01/wheat-rebounds-as-black-sea-disruptions-offset-weak-us-exports",
-      "published": "Tue, 01 Dec 2026 03:24:34 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     }
