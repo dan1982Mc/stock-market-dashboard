@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 23:53 UTC",
+  "updated_at": "2026-12-01 05:20 UTC",
   "tone": "CAUTIOUS / RISK-OFF",
   "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
@@ -23,25 +23,25 @@
       "source_group": "Financial Times"
     },
     {
-      "title": "Gold Notches Another Monthly Loss Ahead of Expected Rate Hike",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-29/gold-advances-as-risk-appetite-recovers-ahead-of-us-jobs-data",
-      "published": "Sun, 29 Nov 2026 23:58:25 GMT",
+      "title": "Chinese LGFV Offers Higher Yield After Bond Sale Falls Through",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-lgfv-offers-higher-yield-after-bond-sale-falls-through",
+      "published": "Tue, 01 Dec 2026 04:49:52 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
     {
-      "title": "Latest Oil Market News and Analysis for Dec. 1",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-30/latest-oil-market-news-and-analysis-for-dec-1",
-      "published": "Mon, 30 Nov 2026 23:01:29 GMT",
+      "title": "Asia Extends AI Trade Rebound; Nvidia’s Huang to Face US Congress",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-01/the-asia-trade-12-1-2026-video",
+      "published": "Tue, 01 Dec 2026 04:19:49 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
     {
-      "title": "ECB turns to crisis veteran De Cos as new strains loom - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPazQ1LXNCQnNXd2lVdDExZDdCQVFxV2NwTmluQ1FXU2wzUkN5REwxYWVzdFdOVS1LN1ZrcEllQ0lleGdic2VHai1VTldNOS1TTXAyQVpiWmhKbXhLaTI3eFNNQnRNMzlFZUpUamI4R0VqS2pBY2NwQkItUm1MeHhacldyQ3FiUm1tUmVzdEM4ZTJndHpteFY2LUthU18weTdMdTZN?oc=5",
-      "published": "Thu, 26 Nov 2026 16:24:04 GMT",
-      "source": "Reuters",
-      "source_group": "Reuters"
+      "title": "Wheat Rebounds as Black Sea Disruptions Offset Weak US Exports",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-01/wheat-rebounds-as-black-sea-disruptions-offset-weak-us-exports",
+      "published": "Tue, 01 Dec 2026 03:24:34 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
     }
   ]
 }
