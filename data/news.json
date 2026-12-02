@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 08:24 UTC",
+  "updated_at": "2026-12-02 12:48 UTC",
   "tone": "CAUTIOUS / RISK-OFF",
   "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
@@ -16,16 +16,23 @@
       "source_group": "Reuters"
     },
     {
-      "title": "Warren Buffett Dies at 96; Nvidia’s Huang Faces Congress",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-02/horizons-middle-east-africa-12-2-2026-video",
-      "published": "Wed, 02 Dec 2026 07:34:42 GMT",
+      "title": "Stocks Fall After Huang's Testimony; Warren Buffett Dies at 96",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-02/bloomberg-brief-12-02-2026-video",
+      "published": "Wed, 02 Dec 2026 12:16:28 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
     {
       "title": "Warren Buffett, America’s legendary investor, dies at 96",
       "link": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
-      "published": "Wed, 02 Dec 2026 00:05:58 GMT",
+      "published": "Wed, 02 Dec 2026 11:11:38 GMT",
+      "source": "Financial Times",
+      "source_group": "Financial Times"
+    },
+    {
+      "title": "Putin’s war with Ukraine pushes Russia into expensive borrowing",
+      "link": "https://www.ft.com/content/dfc62b1e-32d7-4cfe-83b4-f69f9ecf1c25?syn-25a6b1a6=1",
+      "published": "Wed, 02 Dec 2026 11:00:57 GMT",
       "source": "Financial Times",
       "source_group": "Financial Times"
     },
@@ -33,13 +40,6 @@
       "title": "BlackRock turns bullish on US stocks following tech sell-off",
       "link": "https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda?syn-25a6b1a6=1",
       "published": "Tue, 01 Dec 2026 22:06:28 GMT",
-      "source": "Financial Times",
-      "source_group": "Financial Times"
-    },
-    {
-      "title": "Will Kevin Warsh ruin Christmas?",
-      "link": "https://www.ft.com/content/43eaa950-0108-4f72-8279-9c2b9f7f87d4?syn-25a6b1a6=1",
-      "published": "Tue, 01 Dec 2026 21:00:00 GMT",
       "source": "Financial Times",
       "source_group": "Financial Times"
     }
