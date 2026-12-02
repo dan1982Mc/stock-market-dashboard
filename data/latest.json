@@ -1,8 +1,8 @@
 {
   "version": "2.0.6",
   "mode": "LIVE",
-  "updated_at": "2026-12-01 08:52 UTC",
-  "data_through": "2026-12-01",
+  "updated_at": "2026-12-02 15:30 UTC",
+  "data_through": "2026-12-02",
   "brief": {
     "status": "WARNING",
     "label": "WARNING / MIXED",
@@ -11,31 +11,31 @@
   "equities": [
     {
       "name": "ACWI",
-      "current": -1.2,
-      "display": "-1.2% vs 200DMA",
-      "detail": "50DMA 156.7 \u00b7 200DMA 153.3",
-      "percentile": 17.0,
-      "percentile_label": "P17",
+      "current": -0.4,
+      "display": "-0.4% vs 200DMA",
+      "detail": "50DMA 156.3 \u00b7 200DMA 153.4",
+      "percentile": 18.0,
+      "percentile_label": "P18",
       "band": {
         "p05": -9.5,
         "p25": 1.57,
         "p50": 6.0,
-        "p75": 9.13,
-        "p95": 13.19,
+        "p75": 9.12,
+        "p95": 13.18,
         "p05_label": -9.5,
-        "p95_label": 13.19
+        "p95_label": 13.18
       }
     },
     {
       "name": "US equities",
-      "current": -0.2,
-      "display": "-0.2% vs 200DMA",
-      "detail": "50DMA 7589.6 \u00b7 200DMA 7356.8",
-      "percentile": 19.0,
-      "percentile_label": "P19",
+      "current": 0.4,
+      "display": "+0.4% vs 200DMA",
+      "detail": "50DMA 7574.9 \u00b7 200DMA 7362.4",
+      "percentile": 20.0,
+      "percentile_label": "P20",
       "band": {
         "p05": -8.25,
-        "p25": 1.85,
+        "p25": 1.82,
         "p50": 6.32,
         "p75": 9.68,
         "p95": 13.33,
@@ -45,16 +45,16 @@
     },
     {
       "name": "Europe",
-      "current": -1.9,
-      "display": "-1.9% vs 200DMA",
-      "detail": "50DMA 87.1 \u00b7 200DMA 87.1",
-      "percentile": 20.0,
-      "percentile_label": "P20",
+      "current": -0.6,
+      "display": "-0.6% vs 200DMA",
+      "detail": "50DMA 87.0 \u00b7 200DMA 87.1",
+      "percentile": 25.0,
+      "percentile_label": "P25",
       "band": {
         "p05": -12.96,
-        "p25": -0.45,
-        "p50": 4.92,
-        "p75": 9.09,
+        "p25": -0.48,
+        "p50": 4.91,
+        "p75": 9.08,
         "p95": 14.63,
         "p05_label": -12.96,
         "p95_label": 14.63
@@ -64,14 +64,14 @@
       "name": "Emerging markets",
       "current": -6.2,
       "display": "-6.2% vs 200DMA",
-      "detail": "50DMA 62.9 \u00b7 200DMA 63.7",
+      "detail": "50DMA 62.5 \u00b7 200DMA 63.7",
       "percentile": 17.0,
       "percentile_label": "P17",
       "band": {
         "p05": -12.95,
-        "p25": -3.06,
-        "p50": 3.3,
-        "p75": 9.2,
+        "p25": -3.12,
+        "p50": 3.29,
+        "p75": 9.17,
         "p95": 17.98,
         "p05_label": -12.95,
         "p95_label": 17.98
@@ -81,15 +81,15 @@
   "risk": [
     {
       "name": "US volatility (VIX)",
-      "current": 21.3,
-      "display": "21.3",
+      "current": 19.0,
+      "display": "19.0",
       "detail": "30-day option-implied volatility index.",
-      "percentile": 74.0,
-      "percentile_label": "P74",
+      "percentile": 63.0,
+      "percentile_label": "P63",
       "band": {
         "p05": 10.72,
         "p25": 13.94,
-        "p50": 17.05,
+        "p50": 17.06,
         "p75": 21.57,
         "p95": 31.03,
         "p05_label": 10.72,
@@ -98,28 +98,28 @@
     },
     {
       "name": "Europe volatility (VSTOXX)",
-      "current": 21.0,
-      "display": "21.0",
+      "current": 18.2,
+      "display": "18.2",
       "detail": "30-day option-implied volatility index.",
-      "percentile": 50.0,
-      "percentile_label": "P50",
+      "percentile": 34.0,
+      "percentile_label": "P34",
       "band": {
         "p05": 13.29,
         "p25": 16.87,
         "p50": 21.04,
         "p75": 26.68,
-        "p95": 42.52,
+        "p95": 42.51,
         "p05_label": 13.29,
-        "p95_label": 42.52
+        "p95_label": 42.51
       }
     },
     {
       "name": "Emerging-market volatility (VXEEM)",
-      "current": 34.3,
-      "display": "34.3",
+      "current": 32.5,
+      "display": "32.5",
       "detail": "30-day option-implied volatility index.",
-      "percentile": 93.0,
-      "percentile_label": "P93",
+      "percentile": 92.0,
+      "percentile_label": "P92",
       "band": {
         "p05": 15.6,
         "p25": 18.23,
@@ -132,14 +132,14 @@
     },
     {
       "name": "ACWI drawdown",
-      "current": -6.7,
-      "display": "-6.7%",
+      "current": -6.0,
+      "display": "-6.0%",
       "detail": "Distance from the running ACWI high.",
-      "percentile": 27.0,
-      "percentile_label": "P27",
+      "percentile": 30.0,
+      "percentile_label": "P30",
       "band": {
         "p05": -17.94,
-        "p25": -7.19,
+        "p25": -7.18,
         "p50": -2.28,
         "p75": -0.4,
         "p95": 0.0,
@@ -170,35 +170,35 @@
   "cross_asset": [
     {
       "name": "US 10Y yield",
-      "current": 4.92,
-      "display": "4.92%",
+      "current": 5.08,
+      "display": "5.08%",
       "detail": "Treasury market yield proxy.",
-      "percentile": 98.0,
-      "percentile_label": "P98",
+      "percentile": 99.0,
+      "percentile_label": "P99",
       "band": {
         "p05": 0.74,
         "p25": 1.9,
         "p50": 2.89,
         "p75": 4.16,
-        "p95": 4.63,
+        "p95": 4.64,
         "p05_label": 0.74,
-        "p95_label": 4.63
+        "p95_label": 4.64
       }
     },
     {
       "name": "Gold",
-      "current": 3676.0,
-      "display": "$3,676",
+      "current": 3672.0,
+      "display": "$3,672",
       "detail": "Gold futures price proxy.",
       "percentile": 88.0,
       "percentile_label": "P88",
       "band": {
-        "p05": 1221.96,
-        "p25": 1348.4,
-        "p50": 1825.1,
-        "p75": 2355.65,
+        "p05": 1222.34,
+        "p25": 1350.25,
+        "p50": 1825.4,
+        "p75": 2357.1,
         "p95": 4419.91,
-        "p05_label": 1221.96,
+        "p05_label": 1222.34,
         "p95_label": 4419.91
       }
     }
@@ -206,7 +206,7 @@
   "priced_in": [
     {
       "name": "Equity volatility already priced",
-      "display": "US 21.3 VIX",
+      "display": "US 19.0 VIX",
       "explanation": "Option prices embed near-term volatility; European and emerging-market volatility are shown alongside it."
     },
     {
