@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 03:47 UTC",
+  "updated_at": "2026-12-02 08:24 UTC",
   "tone": "CAUTIOUS / RISK-OFF",
   "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
@@ -9,16 +9,16 @@
   ],
   "articles": [
     {
-      "title": "Inflation pressures see some call for 50 bps rate hike by Indian central bank - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWGlvRmZLQk9fZTFIYlpTU3hSOEFxZ1pleEpNVmhDRlZnckNQbDdQX0poU1J0RmE4WGtVTTRGR096Sk13S0kyUjk3cmtSMjNtbkVxOXhsaGxKSW9yT3ZRLS01dWdJYVpOM2JxVnFjcjIwc1EwdHF6NVk0a1F2eE5acUdWaUZKYXRWSFFwZWdQZmJMZ1I2LW9MTGgyR2FRWFVlXzdqUk9HTFVPY3Y1S2lMUDcyUGFNLXZXOXJWdFNn?oc=5",
-      "published": "Wed, 02 Dec 2026 00:34:00 GMT",
+      "title": "Sky-high borrowing costs push Russia towards debt trap - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcUJ1Yk1WN1ZUWHFZNjl3elJTRzJNU25RcmlrRTh4MkMtWG9xaGptNHM2ZDl3OE5JMzZmTVhKSUFzbGlIbm95RDhkbEJoQTBTbmZjUXhZcFZRRkVDeVd0ZnJSWHdvYUF3cVFTb2tlcVRKOUN5SGd4YjRiQ1EyUFpLZ0o0YlhkTkU4X3dES1JreTFJWnk0NDI5czZfbXFQSXk4dFVlaWRVT192dmc?oc=5",
+      "published": "Tue, 01 Dec 2026 13:04:10 GMT",
       "source": "Reuters",
       "source_group": "Reuters"
     },
     {
-      "title": "Indonesia Bonds Draw Most Foreign Demand in 18 Months on Yields",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-02/indonesia-bonds-draw-most-foreign-demand-in-18-months-on-yields",
-      "published": "Wed, 02 Dec 2026 03:01:18 GMT",
+      "title": "Warren Buffett Dies at 96; Nvidia’s Huang Faces Congress",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-02/horizons-middle-east-africa-12-2-2026-video",
+      "published": "Wed, 02 Dec 2026 07:34:42 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
@@ -30,16 +30,16 @@
       "source_group": "Financial Times"
     },
     {
-      "title": "Warren Buffett, ‘Oracle’ to Legions of Investors, Dies at 96",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96",
-      "published": "Tue, 01 Dec 2026 23:05:54 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
-    },
-    {
       "title": "BlackRock turns bullish on US stocks following tech sell-off",
       "link": "https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda?syn-25a6b1a6=1",
       "published": "Tue, 01 Dec 2026 22:06:28 GMT",
+      "source": "Financial Times",
+      "source_group": "Financial Times"
+    },
+    {
+      "title": "Will Kevin Warsh ruin Christmas?",
+      "link": "https://www.ft.com/content/43eaa950-0108-4f72-8279-9c2b9f7f87d4?syn-25a6b1a6=1",
+      "published": "Tue, 01 Dec 2026 21:00:00 GMT",
       "source": "Financial Times",
       "source_group": "Financial Times"
     }
