@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 08:51 UTC",
+  "updated_at": "2026-12-02 03:47 UTC",
   "tone": "CAUTIOUS / RISK-OFF",
   "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
@@ -9,39 +9,39 @@
   ],
   "articles": [
     {
-      "title": "European stocks end higher on easing tariff fears, ECB leadership continuity - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWDAyOS03ZTA0ZzRTRmR6d2diZDJ5X0V0ejhjSlg1MzhMaTlCNU1LNTBCYVlJS2VhVV9USmNxYnNGYk9CaTdYckN1NVBZLWNKQm9BYXB5SEpNYVMyN3hzbFRjaExPY3piakNDakM1Qm1NSDJ1MFJLZzF3NGN5TFVCYThrYmNzZFhyVzN1bVBhaXh6a2t4cUxNQzBGUnpWVVFxb1l2cFR5WE1UZ0tvUEpDcw?oc=5",
-      "published": "Thu, 26 Nov 2026 17:43:00 GMT",
+      "title": "Inflation pressures see some call for 50 bps rate hike by Indian central bank - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWGlvRmZLQk9fZTFIYlpTU3hSOEFxZ1pleEpNVmhDRlZnckNQbDdQX0poU1J0RmE4WGtVTTRGR096Sk13S0kyUjk3cmtSMjNtbkVxOXhsaGxKSW9yT3ZRLS01dWdJYVpOM2JxVnFjcjIwc1EwdHF6NVk0a1F2eE5acUdWaUZKYXRWSFFwZWdQZmJMZ1I2LW9MTGgyR2FRWFVlXzdqUk9HTFVPY3Y1S2lMUDcyUGFNLXZXOXJWdFNn?oc=5",
+      "published": "Wed, 02 Dec 2026 00:34:00 GMT",
       "source": "Reuters",
       "source_group": "Reuters"
     },
     {
-      "title": "Major Indian Refiner Stands by Mideast Oil Suppliers Despite War",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-01/major-indian-refiner-stands-by-mideast-oil-suppliers-despite-war",
-      "published": "Tue, 01 Dec 2026 08:45:02 GMT",
+      "title": "Indonesia Bonds Draw Most Foreign Demand in 18 Months on Yields",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-02/indonesia-bonds-draw-most-foreign-demand-in-18-months-on-yields",
+      "published": "Wed, 02 Dec 2026 03:01:18 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
     {
-      "title": "Kevin Warsh and the ghost of Christmas past",
-      "link": "https://www.ft.com/content/2f6f5cea-7c08-493d-8760-a67393257974?syn-25a6b1a6=1",
-      "published": "Tue, 01 Dec 2026 06:30:08 GMT",
+      "title": "Warren Buffett, America’s legendary investor, dies at 96",
+      "link": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
+      "published": "Wed, 02 Dec 2026 00:05:58 GMT",
       "source": "Financial Times",
       "source_group": "Financial Times"
     },
     {
-      "title": "Top Economists See Bigger India Rate Hike on GDP, Inflation",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-01/top-economists-see-bigger-india-rate-hike-on-growth-inflation",
-      "published": "Tue, 01 Dec 2026 05:59:14 GMT",
+      "title": "Warren Buffett, ‘Oracle’ to Legions of Investors, Dies at 96",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96",
+      "published": "Tue, 01 Dec 2026 23:05:54 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
     {
-      "title": "Chinese LGFV Offers Higher Yield After Bond Sale Falters",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-lgfv-offers-higher-yield-after-bond-sale-falls-through",
-      "published": "Tue, 01 Dec 2026 04:49:52 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
+      "title": "BlackRock turns bullish on US stocks following tech sell-off",
+      "link": "https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda?syn-25a6b1a6=1",
+      "published": "Tue, 01 Dec 2026 22:06:28 GMT",
+      "source": "Financial Times",
+      "source_group": "Financial Times"
     }
   ]
 }
