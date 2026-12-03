@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 15:29 UTC",
+  "updated_at": "2026-12-03 08:29 UTC",
   "tone": "CAUTIOUS / RISK-OFF",
   "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
@@ -9,6 +9,13 @@
   ],
   "articles": [
     {
+      "title": "Exxon and Chevron hold back on capital spending despite Iran war windfall",
+      "link": "https://www.ft.com/content/73bd2124-1ac6-4db8-9c84-5ae95a10d6de?syn-25a6b1a6=1",
+      "published": "Wed, 02 Dec 2026 23:05:45 GMT",
+      "source": "Financial Times",
+      "source_group": "Financial Times"
+    },
+    {
       "title": "Sky-high borrowing costs push Russia towards debt trap - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcUJ1Yk1WN1ZUWHFZNjl3elJTRzJNU25RcmlrRTh4MkMtWG9xaGptNHM2ZDl3OE5JMzZmTVhKSUFzbGlIbm95RDhkbEJoQTBTbmZjUXhZcFZRRkVDeVd0ZnJSWHdvYUF3cVFTb2tlcVRKOUN5SGd4YjRiQ1EyUFpLZ0o0YlhkTkU4X3dES1JreTFJWnk0NDI5czZfbXFQSXk4dFVlaWRVT192dmc?oc=5",
       "published": "Tue, 01 Dec 2026 13:04:10 GMT",
@@ -16,32 +23,25 @@
       "source_group": "Reuters"
     },
     {
-      "title": "Warren Buffett Believed in People and Institutions, NYSE's Martin Says",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffett-believed-in-people-nyse-s-martin-says-video",
-      "published": "Wed, 02 Dec 2026 15:23:10 GMT",
+      "title": "US Targets Top Pakistani Bank’s UAE Branches Over Iran Violation",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-03/us-targets-top-pakistani-bank-s-uae-branches-over-iran-violation",
+      "published": "Thu, 03 Dec 2026 07:27:46 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
     {
-      "title": "Warren Buffett, America’s legendary investor, dies at 96",
-      "link": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
-      "published": "Wed, 02 Dec 2026 11:11:38 GMT",
-      "source": "Financial Times",
-      "source_group": "Financial Times"
+      "title": "November inflation drop not a game changer for ECB, Kocher says - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQjNPeDZ1clkwZWlUQWNKV1pOVEVBZTdaSDFiS2w4ZEkwRWk3OFRwLXdXRzYzb3daRmllbG0xdUJGNTc2cFk0T2RfN092aXNwQURHcl9OcUJ5WWMybXEwT21vZWc0TFFqZ0taMzBYX0xpVUI3SmxCSnEwZ0xtam5VZzlRSW5wSTVlOVZxeUpQZGtxX3B2a2FTQUluV29fVU1lbzlRc1J4WkQ?oc=5",
+      "published": "Wed, 02 Dec 2026 16:53:23 GMT",
+      "source": "Reuters",
+      "source_group": "Reuters"
     },
     {
-      "title": "Putin’s war with Ukraine pushes Russia into expensive borrowing",
-      "link": "https://www.ft.com/content/dfc62b1e-32d7-4cfe-83b4-f69f9ecf1c25?syn-25a6b1a6=1",
-      "published": "Wed, 02 Dec 2026 11:00:57 GMT",
-      "source": "Financial Times",
-      "source_group": "Financial Times"
-    },
-    {
-      "title": "BlackRock turns bullish on US stocks following tech sell-off",
-      "link": "https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda?syn-25a6b1a6=1",
-      "published": "Tue, 01 Dec 2026 22:06:28 GMT",
-      "source": "Financial Times",
-      "source_group": "Financial Times"
+      "title": "Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWWFQMmNPWjNacU16TzdJMDZCcUtSV25NQW9IVXhkS0tkM0x5Tk9DZUFiY2FHYVdHN1RES2N1TWpRYWtNWUVWM1BiRWZaQnhDdnpXRVpWSU4ycm5iYnZkc29CQlZnc1BSNDRlTUVlaEN1NDRSakdrcUxTWWUydHdST25qbmtMazZ3THhMUUV0ejZYUE00SS1GMlVyY3NFRU51Q0RudXFIYk9GR3BFNmdVT0ZEenZnZmZRVmV2WlpsUQ?oc=5",
+      "published": "Wed, 02 Dec 2026 05:45:00 GMT",
+      "source": "Reuters",
+      "source_group": "Reuters"
     }
   ]
 }
