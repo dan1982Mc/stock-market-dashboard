@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 08:29 UTC",
+  "updated_at": "2026-12-03 13:02 UTC",
   "tone": "CAUTIOUS / RISK-OFF",
   "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
@@ -23,25 +23,25 @@
       "source_group": "Reuters"
     },
     {
-      "title": "US Targets Top Pakistani Bank’s UAE Branches Over Iran Violation",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-03/us-targets-top-pakistani-bank-s-uae-branches-over-iran-violation",
-      "published": "Thu, 03 Dec 2026 07:27:46 GMT",
+      "title": "Economist Sahm Sees ‘Good’ US Jobs Picture, Fed Tension on Rate Path",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-03/economist-sahm-sees-good-jobs-picture-fed-rate-tension-video",
+      "published": "Thu, 03 Dec 2026 12:59:38 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
     {
-      "title": "November inflation drop not a game changer for ECB, Kocher says - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQjNPeDZ1clkwZWlUQWNKV1pOVEVBZTdaSDFiS2w4ZEkwRWk3OFRwLXdXRzYzb3daRmllbG0xdUJGNTc2cFk0T2RfN092aXNwQURHcl9OcUJ5WWMybXEwT21vZWc0TFFqZ0taMzBYX0xpVUI3SmxCSnEwZ0xtam5VZzlRSW5wSTVlOVZxeUpQZGtxX3B2a2FTQUluV29fVU1lbzlRc1J4WkQ?oc=5",
-      "published": "Wed, 02 Dec 2026 16:53:23 GMT",
-      "source": "Reuters",
-      "source_group": "Reuters"
+      "title": "Futures Slide With Huang Testimony Ahead, Mounting Crypto Fear",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-03/futures-slide-with-huang-testimony-ahead-mounting-crypto-fear",
+      "published": "Thu, 03 Dec 2026 12:47:28 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
     },
     {
-      "title": "Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWWFQMmNPWjNacU16TzdJMDZCcUtSV25NQW9IVXhkS0tkM0x5Tk9DZUFiY2FHYVdHN1RES2N1TWpRYWtNWUVWM1BiRWZaQnhDdnpXRVpWSU4ycm5iYnZkc29CQlZnc1BSNDRlTUVlaEN1NDRSakdrcUxTWWUydHdST25qbmtMazZ3THhMUUV0ejZYUE00SS1GMlVyY3NFRU51Q0RudXFIYk9GR3BFNmdVT0ZEenZnZmZRVmV2WlpsUQ?oc=5",
-      "published": "Wed, 02 Dec 2026 05:45:00 GMT",
-      "source": "Reuters",
-      "source_group": "Reuters"
+      "title": "Global Bonds Rally as Bitcoin Plunge Spurs Demand for Havens",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-03/global-bonds-rally-as-bitcoin-plunge-spurs-demand-for-havens",
+      "published": "Thu, 03 Dec 2026 11:18:39 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
     }
   ]
 }
