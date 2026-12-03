@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 13:02 UTC",
+  "updated_at": "2026-12-03 16:58 UTC",
   "tone": "CAUTIOUS / RISK-OFF",
   "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
@@ -23,25 +23,25 @@
       "source_group": "Reuters"
     },
     {
-      "title": "Economist Sahm Sees ‘Good’ US Jobs Picture, Fed Tension on Rate Path",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-03/economist-sahm-sees-good-jobs-picture-fed-rate-tension-video",
-      "published": "Thu, 03 Dec 2026 12:59:38 GMT",
+      "title": "Alice Schroeder on Warren Buffett’s Legacy",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-03/alice-schroeder-on-warren-buffett-s-legacy",
+      "published": "Thu, 03 Dec 2026 16:35:35 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
     {
-      "title": "Futures Slide With Huang Testimony Ahead, Mounting Crypto Fear",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-03/futures-slide-with-huang-testimony-ahead-mounting-crypto-fear",
-      "published": "Thu, 03 Dec 2026 12:47:28 GMT",
+      "title": "Warren Buffett Biographer Recounts Billionaire’s Humble Moments",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-03/warren-buffett-biographer-recounts-billionaire-s-humble-moments",
+      "published": "Thu, 03 Dec 2026 16:27:23 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
     {
-      "title": "Global Bonds Rally as Bitcoin Plunge Spurs Demand for Havens",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-03/global-bonds-rally-as-bitcoin-plunge-spurs-demand-for-havens",
-      "published": "Thu, 03 Dec 2026 11:18:39 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
+      "title": "ECB's Lane backs hike as inflation peak is yet to come - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZnhHaW5rMXdYU0ZyUDZreUdoME5hYTBiRzlkbHpNWU9WeDNSc1EycGd1Zk5jOXVFc3k2Tnh6SVA3aE5lN1lmT3FDSi14UXRVaGVJTTN5TWJOTWxJZU9ybWd5V05zR2M0a091XzhhR0N4ckhQOXYtLVAwSGp3MTlIc040cTZ6X1lYQnJTdEctVmVZOGUxV190cm5qc3d1LVNSRWdhdFFKZzVGNXM?oc=5",
+      "published": "Wed, 02 Dec 2026 17:09:37 GMT",
+      "source": "Reuters",
+      "source_group": "Reuters"
     }
   ]
 }
