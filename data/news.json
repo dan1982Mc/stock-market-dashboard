@@ -1,47 +1,49 @@
 {
-  "updated_at": "2026-12-03 20:04 UTC",
+  "updated_at": "2026-12-04 15:32 UTC",
   "tone": "CAUTIOUS / RISK-OFF",
-  "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
+  "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 2 source groups are used; market indicators remain the primary signal.",
   "sources": [
     "Bloomberg",
-    "Financial Times",
-    "Reuters"
+    "Financial Times"
   ],
   "articles": [
     {
-      "title": "Exxon and Chevron hold back on capital spending despite Iran war windfall",
-      "link": "https://www.ft.com/content/73bd2124-1ac6-4db8-9c84-5ae95a10d6de?syn-25a6b1a6=1",
-      "published": "Wed, 02 Dec 2026 23:05:45 GMT",
+      "title": "Bitcoin tumbles as NSA warning sparks crypto security fears",
+      "link": "https://www.ft.com/content/7a7b7097-f413-4f35-9a29-b0aaf9d6e015?syn-25a6b1a6=1",
+      "published": "Thu, 03 Dec 2026 17:08:20 GMT",
       "source": "Financial Times",
       "source_group": "Financial Times"
     },
     {
-      "title": "Sky-high borrowing costs push Russia towards debt trap - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcUJ1Yk1WN1ZUWHFZNjl3elJTRzJNU25RcmlrRTh4MkMtWG9xaGptNHM2ZDl3OE5JMzZmTVhKSUFzbGlIbm95RDhkbEJoQTBTbmZjUXhZcFZRRkVDeVd0ZnJSWHdvYUF3cVFTb2tlcVRKOUN5SGd4YjRiQ1EyUFpLZ0o0YlhkTkU4X3dES1JreTFJWnk0NDI5czZfbXFQSXk4dFVlaWRVT192dmc?oc=5",
-      "published": "Tue, 01 Dec 2026 13:04:10 GMT",
-      "source": "Reuters",
-      "source_group": "Reuters"
-    },
-    {
-      "title": "S&P 500 Churns on Bitcoin Selloff as Nvidia Falls: Markets Wrap",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-02/-stock-market-today-dow-s-p-live-updates",
-      "published": "Wed, 02 Dec 2026 22:03:46 GMT",
+      "title": "Latest Oil Market News and Analysis for Dec. 4",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-03/latest-oil-market-news-and-analysis-for-dec-4",
+      "published": "Thu, 03 Dec 2026 23:02:34 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
     {
-      "title": "Big Banks See Treasury Rebound in 2027 as Fed Concludes Hikes",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-03/big-banks-see-treasury-rebound-in-2027-as-fed-concludes-hikes",
-      "published": "Thu, 03 Dec 2026 18:12:20 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
+      "title": "Warren Buffett: Great guy or PR genius?",
+      "link": "https://www.ft.com/content/0d49efac-756e-455a-a6cc-fa7eaa71932f?syn-25a6b1a6=1",
+      "published": "Thu, 03 Dec 2026 21:00:00 GMT",
+      "source": "Financial Times",
+      "source_group": "Financial Times"
     },
     {
-      "title": "Shipowners use complex methods to evade Iranian threats",
-      "link": "https://www.ft.com/content/cf799476-1678-4af3-a8a5-6c8cedb4cf0a?syn-25a6b1a6=1",
-      "published": "Thu, 03 Dec 2026 05:00:05 GMT",
+      "title": "French government bonds rally on Lisnard polling surge",
+      "link": "https://www.ft.com/content/049e215d-8e78-48dd-80e4-b99c46525a50?syn-25a6b1a6=1",
+      "published": "Thu, 03 Dec 2026 17:48:27 GMT",
+      "source": "Financial Times",
+      "source_group": "Financial Times"
+    },
+    {
+      "title": "Wall Street stocks fall after new AI fears spook investors",
+      "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+      "published": "Fri, 04 Dec 2026 15:22:14 GMT",
       "source": "Financial Times",
       "source_group": "Financial Times"
     }
+  ],
+  "source_warnings": [
+    "Reuters: HTTP Error 503: Service Unavailable"
   ]
 }
