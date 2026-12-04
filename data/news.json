@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 19:32 UTC",
+  "updated_at": "2026-12-04 22:15 UTC",
   "tone": "CAUTIOUS / RISK-OFF",
   "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
@@ -16,6 +16,13 @@
       "source_group": "Financial Times"
     },
     {
+      "title": "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/trump-loses-bid-to-sell-seized-oil-tanker-in-sanctions-blow",
+      "published": "Fri, 04 Dec 2026 21:42:09 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
+    },
+    {
       "title": "Sky-high borrowing costs push Russia towards debt trap - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcUJ1Yk1WN1ZUWHFZNjl3elJTRzJNU25RcmlrRTh4MkMtWG9xaGptNHM2ZDl3OE5JMzZmTVhKSUFzbGlIbm95RDhkbEJoQTBTbmZjUXhZcFZRRkVDeVd0ZnJSWHdvYUF3cVFTb2tlcVRKOUN5SGd4YjRiQ1EyUFpLZ0o0YlhkTkU4X3dES1JreTFJWnk0NDI5czZfbXFQSXk4dFVlaWRVT192dmc?oc=5",
       "published": "Tue, 01 Dec 2026 13:04:10 GMT",
@@ -23,23 +30,16 @@
       "source_group": "Reuters"
     },
     {
-      "title": "Short Covering Makes Traders Wonder If Rebound Is Doomed to Fail",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-04/short-covering-makes-traders-wonder-if-rebound-is-doomed-to-fail",
-      "published": "Fri, 04 Dec 2026 13:40:11 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
-    },
-    {
-      "title": "November inflation drop not a game changer for ECB, Kocher says - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQjNPeDZ1clkwZWlUQWNKV1pOVEVBZTdaSDFiS2w4ZEkwRWk3OFRwLXdXRzYzb3daRmllbG0xdUJGNTc2cFk0T2RfN092aXNwQURHcl9OcUJ5WWMybXEwT21vZWc0TFFqZ0taMzBYX0xpVUI3SmxCSnEwZ0xtam5VZzlRSW5wSTVlOVZxeUpQZGtxX3B2a2FTQUluV29fVU1lbzlRc1J4WkQ?oc=5",
-      "published": "Wed, 02 Dec 2026 16:53:23 GMT",
+      "title": "Amundi is bullish on China's economy, but wary of its stocks - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTDd3M211Szl5UDhoUkI5MmREZFQ0V1Y5R214MDdzWWhvRHpoNmtWR1NBZmlKU000aHhreHRrUHp2OU1pMGE5dEE2djZVXzNwXy1PSlF5STdkNFUyVC1jSTc2bXU1XzZoUldyZ0tqWk14QklWTWJtc2s5aGFET21wdHJJYzJpYlplQ0ZZajdvLXFPZGU2aFVuc0lnWkJEcUtQdHFF?oc=5",
+      "published": "Thu, 03 Dec 2026 17:27:00 GMT",
       "source": "Reuters",
       "source_group": "Reuters"
     },
     {
-      "title": "Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWWFQMmNPWjNacU16TzdJMDZCcUtSV25NQW9IVXhkS0tkM0x5Tk9DZUFiY2FHYVdHN1RES2N1TWpRYWtNWUVWM1BiRWZaQnhDdnpXRVpWSU4ycm5iYnZkc29CQlZnc1BSNDRlTUVlaEN1NDRSakdrcUxTWWUydHdST25qbmtMazZ3THhMUUV0ejZYUE00SS1GMlVyY3NFRU51Q0RudXFIYk9GR3BFNmdVT0ZEenZnZmZRVmV2WlpsUQ?oc=5",
-      "published": "Wed, 02 Dec 2026 05:45:00 GMT",
+      "title": "Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo hike - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMDRLNzlkUEttb2VuWUFCUTBLV2NndWxvd2pzb0FQN1lfRGtyTEF1WlZEVTVXSVBEMEZ5aFFlNlJDMWhHTFNteWxPakJlc0FCbUUyMHpyYWJ2Vy1RSkhPUlY5cFVxNUFPYzYxenNCc011WkdsSkhRaElIYW95UFFZTWdpU0xEckJ6V2ZEaklLMmtFdTJrMzZtVi1hY0gySlVjOUJOUVhxMXo5QQ?oc=5",
+      "published": "Fri, 04 Dec 2026 10:43:47 GMT",
       "source": "Reuters",
       "source_group": "Reuters"
     }
