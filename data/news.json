@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-07 20:22 UTC",
-  "tone": "MIXED",
-  "summary": "News is mixed across the main market and macro themes. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
+  "updated_at": "2026-12-08 00:14 UTC",
+  "tone": "CAUTIOUS / RISK-OFF",
+  "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
     "Bloomberg",
     "Financial Times",
@@ -23,25 +23,25 @@
       "source_group": "Financial Times"
     },
     {
-      "title": "Data Center Fears Spur Cut to Neocloud Spending Outlook",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-07/data-center-fears-spur-cut-to-neocloud-spending-outlook-video",
-      "published": "Mon, 07 Dec 2026 20:09:03 GMT",
+      "title": "Latest Oil Market News and Analysis for Dec. 8",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-07/latest-oil-market-news-and-analysis-for-dec-8",
+      "published": "Mon, 07 Dec 2026 23:03:28 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
     {
-      "title": "BofA Joins Nomura in Recommending Shorting Aussie Against Kiwi",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-07/bofa-joins-nomura-in-recommending-shorting-aussie-against-kiwi",
-      "published": "Mon, 07 Dec 2026 19:49:12 GMT",
+      "title": "Asian Stocks Drop on AI Trade Woes, Oil Declines: Markets Wrap",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap",
+      "published": "Mon, 07 Dec 2026 22:06:56 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
     {
-      "title": "Treasuries Hold Jobs-Report Gains as Tech Shares Stumble",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-07/treasuries-hold-jobs-report-gains-amid-pressure-on-tech-shares",
-      "published": "Mon, 07 Dec 2026 14:48:11 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
+      "title": "Fed to raise interest rates this month and again early next year - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNnhKS25mWWg1TEpHZXVWN2hkRDdaQk55R0hyM1Baa1hpVW1QZ2Rnak1TNVVOWk8zUGZYdzhGU1BoVWRKbFJ5SUg5WnpzUExSWlBDSVUxRlFoXzFMU2JzLVlTLTNSQ3VMbXhCb2hLU0VnVU1jX1JodU9QbkVFMmhnOGFQMjFidzZ1ZklDX2lhN1MyVVpSQU1lLURSMW5RRzM0QTlvNA?oc=5",
+      "published": "Wed, 02 Dec 2026 13:49:09 GMT",
+      "source": "Reuters",
+      "source_group": "Reuters"
     }
   ]
 }
