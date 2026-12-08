@@ -1,16 +1,31 @@
 {
-  "updated_at": "2026-12-08 19:12 UTC",
+  "updated_at": "2026-12-08 22:10 UTC",
   "tone": "CAUTIOUS / RISK-OFF",
-  "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 2 source groups are used; market indicators remain the primary signal.",
+  "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
     "Bloomberg",
-    "Financial Times"
+    "Financial Times",
+    "Reuters"
   ],
   "articles": [
     {
-      "title": "Bessent Warns Iran of 'Devastating Response' If Tehran Attacks",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-08/bessent-threatens-devastating-response-if-iran-attacks-video-mxexgaz4",
-      "published": "Tue, 08 Dec 2026 16:42:15 GMT",
+      "title": "US diesel prices expected to remain elevated in 2027 as Iran war reverberates",
+      "link": "https://www.ft.com/content/f060f5eb-465c-4a1e-b752-f9dde645e8d2?syn-25a6b1a6=1",
+      "published": "Tue, 08 Dec 2026 21:41:59 GMT",
+      "source": "Financial Times",
+      "source_group": "Financial Times"
+    },
+    {
+      "title": "Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo hike - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMDRLNzlkUEttb2VuWUFCUTBLV2NndWxvd2pzb0FQN1lfRGtyTEF1WlZEVTVXSVBEMEZ5aFFlNlJDMWhHTFNteWxPakJlc0FCbUUyMHpyYWJ2Vy1RSkhPUlY5cFVxNUFPYzYxenNCc011WkdsSkhRaElIYW95UFFZTWdpU0xEckJ6V2ZEaklLMmtFdTJrMzZtVi1hY0gySlVjOUJOUVhxMXo5QQ?oc=5",
+      "published": "Fri, 04 Dec 2026 10:19:58 GMT",
+      "source": "Reuters",
+      "source_group": "Reuters"
+    },
+    {
+      "title": "IRS Pays Record Award to Whistleblowers in $1 Billion Tax Scam",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-08/irs-pays-record-award-to-whistleblowers-in-1-billion-tax-scam",
+      "published": "Tue, 08 Dec 2026 21:00:09 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
@@ -27,23 +42,6 @@
       "published": "Tue, 08 Dec 2026 12:00:04 GMT",
       "source": "Financial Times",
       "source_group": "Financial Times"
-    },
-    {
-      "title": "US Cuts 2027 Gasoline Price Forecast as Oil Supply Concerns Ease",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-08/us-lowers-forecasts-for-2027-gasoline-prices-as-oil-crunch-eases",
-      "published": "Tue, 08 Dec 2026 18:45:18 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
-    },
-    {
-      "title": "Forecast Errors Throw European Power Markets Into Turmoil",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-08/forecast-errors-throw-european-power-markets-into-turmoil",
-      "published": "Tue, 08 Dec 2026 16:46:07 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
     }
-  ],
-  "source_warnings": [
-    "Reuters: HTTP Error 429: Too Many Requests"
   ]
 }
