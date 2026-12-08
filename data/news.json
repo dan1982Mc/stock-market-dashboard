@@ -1,47 +1,49 @@
 {
-  "updated_at": "2026-12-08 06:21 UTC",
+  "updated_at": "2026-12-08 19:12 UTC",
   "tone": "CAUTIOUS / RISK-OFF",
-  "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
+  "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 2 source groups are used; market indicators remain the primary signal.",
   "sources": [
     "Bloomberg",
-    "Financial Times",
-    "Reuters"
+    "Financial Times"
   ],
   "articles": [
     {
-      "title": "China Rebuilds Oil Stocks as Imports Top Pre-War Levels",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-08/china-rebuilds-oil-stocks-as-imports-jump-above-pre-war-levels",
-      "published": "Tue, 08 Dec 2026 02:52:08 GMT",
+      "title": "Bessent Warns Iran of 'Devastating Response' If Tehran Attacks",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-08/bessent-threatens-devastating-response-if-iran-attacks-video-mxexgaz4",
+      "published": "Tue, 08 Dec 2026 16:42:15 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
     {
-      "title": "Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo hike - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMDRLNzlkUEttb2VuWUFCUTBLV2NndWxvd2pzb0FQN1lfRGtyTEF1WlZEVTVXSVBEMEZ5aFFlNlJDMWhHTFNteWxPakJlc0FCbUUyMHpyYWJ2Vy1RSkhPUlY5cFVxNUFPYzYxenNCc011WkdsSkhRaElIYW95UFFZTWdpU0xEckJ6V2ZEaklLMmtFdTJrMzZtVi1hY0gySlVjOUJOUVhxMXo5QQ?oc=5",
-      "published": "Fri, 04 Dec 2026 10:19:58 GMT",
-      "source": "Reuters",
-      "source_group": "Reuters"
-    },
-    {
-      "title": "US law firms warm to private equity suitors",
-      "link": "https://www.ft.com/content/d427fb68-c265-4564-b36c-28ac68f18351?syn-25a6b1a6=1",
-      "published": "Tue, 08 Dec 2026 05:00:08 GMT",
+      "title": "US stock rebound fizzles as Nvidia falls further",
+      "link": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
+      "published": "Tue, 08 Dec 2026 17:13:08 GMT",
       "source": "Financial Times",
       "source_group": "Financial Times"
     },
     {
-      "title": "India Stock Rally Fuels Record Leveraged Bets by Retail Traders",
-      "link": "https://www.bloomberg.com/news/newsletters/2026-12-08/india-stock-rally-fuels-record-leveraged-bets-by-retail-traders",
-      "published": "Tue, 08 Dec 2026 02:31:00 GMT",
+      "title": "Singapore still ‘lukewarm’ on financing commodity trading after scandals",
+      "link": "https://www.ft.com/content/1de27eed-6335-4d67-b388-5a53fda9e10b?syn-25a6b1a6=1",
+      "published": "Tue, 08 Dec 2026 12:00:04 GMT",
+      "source": "Financial Times",
+      "source_group": "Financial Times"
+    },
+    {
+      "title": "US Cuts 2027 Gasoline Price Forecast as Oil Supply Concerns Ease",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-08/us-lowers-forecasts-for-2027-gasoline-prices-as-oil-crunch-eases",
+      "published": "Tue, 08 Dec 2026 18:45:18 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
     {
-      "title": "Next ECB president vows to ‘act decisively’ in event of bond market turmoil",
-      "link": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1",
-      "published": "Mon, 07 Dec 2026 16:20:11 GMT",
-      "source": "Financial Times",
-      "source_group": "Financial Times"
+      "title": "Forecast Errors Throw European Power Markets Into Turmoil",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-08/forecast-errors-throw-european-power-markets-into-turmoil",
+      "published": "Tue, 08 Dec 2026 16:46:07 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
     }
+  ],
+  "source_warnings": [
+    "Reuters: HTTP Error 429: Too Many Requests"
   ]
 }
