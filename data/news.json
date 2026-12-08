@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 03:54 UTC",
+  "updated_at": "2026-12-08 06:21 UTC",
   "tone": "CAUTIOUS / RISK-OFF",
   "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
@@ -16,11 +16,25 @@
       "source_group": "Bloomberg"
     },
     {
-      "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDdGWjRzOHBDb3g4U3JFRVpaSUNsZUxTWVNhTTUyMHBmOEQzNjRnZ2I1WGpQZEVoR3hJdVcyd252bTFiYVlmbVNzRTQ4WGpkWlNKei1MWWxiUFZwcHFacW5hN0lOUTMyRG5yZC1jUWE1eEphNmowT1pGRHlIbktmLW5PNWNGUDZ0QkkyOWxoSkVOYVA2WmJiNTNHbE5YRzZxX2owSg?oc=5",
-      "published": "Thu, 03 Dec 2026 17:29:30 GMT",
+      "title": "Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo hike - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMDRLNzlkUEttb2VuWUFCUTBLV2NndWxvd2pzb0FQN1lfRGtyTEF1WlZEVTVXSVBEMEZ5aFFlNlJDMWhHTFNteWxPakJlc0FCbUUyMHpyYWJ2Vy1RSkhPUlY5cFVxNUFPYzYxenNCc011WkdsSkhRaElIYW95UFFZTWdpU0xEckJ6V2ZEaklLMmtFdTJrMzZtVi1hY0gySlVjOUJOUVhxMXo5QQ?oc=5",
+      "published": "Fri, 04 Dec 2026 10:19:58 GMT",
       "source": "Reuters",
       "source_group": "Reuters"
+    },
+    {
+      "title": "US law firms warm to private equity suitors",
+      "link": "https://www.ft.com/content/d427fb68-c265-4564-b36c-28ac68f18351?syn-25a6b1a6=1",
+      "published": "Tue, 08 Dec 2026 05:00:08 GMT",
+      "source": "Financial Times",
+      "source_group": "Financial Times"
+    },
+    {
+      "title": "India Stock Rally Fuels Record Leveraged Bets by Retail Traders",
+      "link": "https://www.bloomberg.com/news/newsletters/2026-12-08/india-stock-rally-fuels-record-leveraged-bets-by-retail-traders",
+      "published": "Tue, 08 Dec 2026 02:31:00 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
     },
     {
       "title": "Next ECB president vows to ‘act decisively’ in event of bond market turmoil",
@@ -28,20 +42,6 @@
       "published": "Mon, 07 Dec 2026 16:20:11 GMT",
       "source": "Financial Times",
       "source_group": "Financial Times"
-    },
-    {
-      "title": "Ballooning AI debt could crowd out weak government borrowers, BIS warns",
-      "link": "https://www.ft.com/content/c68998ea-adac-4f47-9fc3-a1593f0778af?syn-25a6b1a6=1",
-      "published": "Mon, 07 Dec 2026 12:51:54 GMT",
-      "source": "Financial Times",
-      "source_group": "Financial Times"
-    },
-    {
-      "title": "November inflation drop not a game changer for ECB, Kocher says - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQjNPeDZ1clkwZWlUQWNKV1pOVEVBZTdaSDFiS2w4ZEkwRWk3OFRwLXdXRzYzb3daRmllbG0xdUJGNTc2cFk0T2RfN092aXNwQURHcl9OcUJ5WWMybXEwT21vZWc0TFFqZ0taMzBYX0xpVUI3SmxCSnEwZ0xtam5VZzlRSW5wSTVlOVZxeUpQZGtxX3B2a2FTQUluV29fVU1lbzlRc1J4WkQ?oc=5",
-      "published": "Wed, 02 Dec 2026 16:53:23 GMT",
-      "source": "Reuters",
-      "source_group": "Reuters"
     }
   ]
 }
