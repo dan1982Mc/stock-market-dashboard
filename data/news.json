@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 00:14 UTC",
+  "updated_at": "2026-12-08 03:54 UTC",
   "tone": "CAUTIOUS / RISK-OFF",
   "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
@@ -8,6 +8,13 @@
     "Reuters"
   ],
   "articles": [
+    {
+      "title": "China Rebuilds Oil Stocks as Imports Top Pre-War Levels",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-08/china-rebuilds-oil-stocks-as-imports-jump-above-pre-war-levels",
+      "published": "Tue, 08 Dec 2026 02:52:08 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
+    },
     {
       "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off - Reuters",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDdGWjRzOHBDb3g4U3JFRVpaSUNsZUxTWVNhTTUyMHBmOEQzNjRnZ2I1WGpQZEVoR3hJdVcyd252bTFiYVlmbVNzRTQ4WGpkWlNKei1MWWxiUFZwcHFacW5hN0lOUTMyRG5yZC1jUWE1eEphNmowT1pGRHlIbktmLW5PNWNGUDZ0QkkyOWxoSkVOYVA2WmJiNTNHbE5YRzZxX2owSg?oc=5",
@@ -23,23 +30,16 @@
       "source_group": "Financial Times"
     },
     {
-      "title": "Latest Oil Market News and Analysis for Dec. 8",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-07/latest-oil-market-news-and-analysis-for-dec-8",
-      "published": "Mon, 07 Dec 2026 23:03:28 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
+      "title": "Ballooning AI debt could crowd out weak government borrowers, BIS warns",
+      "link": "https://www.ft.com/content/c68998ea-adac-4f47-9fc3-a1593f0778af?syn-25a6b1a6=1",
+      "published": "Mon, 07 Dec 2026 12:51:54 GMT",
+      "source": "Financial Times",
+      "source_group": "Financial Times"
     },
     {
-      "title": "Asian Stocks Drop on AI Trade Woes, Oil Declines: Markets Wrap",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap",
-      "published": "Mon, 07 Dec 2026 22:06:56 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
-    },
-    {
-      "title": "Fed to raise interest rates this month and again early next year - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNnhKS25mWWg1TEpHZXVWN2hkRDdaQk55R0hyM1Baa1hpVW1QZ2Rnak1TNVVOWk8zUGZYdzhGU1BoVWRKbFJ5SUg5WnpzUExSWlBDSVUxRlFoXzFMU2JzLVlTLTNSQ3VMbXhCb2hLU0VnVU1jX1JodU9QbkVFMmhnOGFQMjFidzZ1ZklDX2lhN1MyVVpSQU1lLURSMW5RRzM0QTlvNA?oc=5",
-      "published": "Wed, 02 Dec 2026 13:49:09 GMT",
+      "title": "November inflation drop not a game changer for ECB, Kocher says - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQjNPeDZ1clkwZWlUQWNKV1pOVEVBZTdaSDFiS2w4ZEkwRWk3OFRwLXdXRzYzb3daRmllbG0xdUJGNTc2cFk0T2RfN092aXNwQURHcl9OcUJ5WWMybXEwT21vZWc0TFFqZ0taMzBYX0xpVUI3SmxCSnEwZ0xtam5VZzlRSW5wSTVlOVZxeUpQZGtxX3B2a2FTQUluV29fVU1lbzlRc1J4WkQ?oc=5",
+      "published": "Wed, 02 Dec 2026 16:53:23 GMT",
       "source": "Reuters",
       "source_group": "Reuters"
     }
