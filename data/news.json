@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 22:10 UTC",
+  "updated_at": "2026-12-09 01:05 UTC",
   "tone": "CAUTIOUS / RISK-OFF",
   "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
@@ -16,6 +16,20 @@
       "source_group": "Financial Times"
     },
     {
+      "title": "Oil Supertankers Bound for Fujairah U-Turn After Attacks",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-08/oil-supertankers-bound-for-fujairah-u-turn-after-recent-attacks",
+      "published": "Tue, 08 Dec 2026 07:04:37 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
+    },
+    {
+      "title": "Oil prices rise as Middle East supply concerns offset demand fears - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc=5",
+      "published": "Tue, 08 Dec 2026 20:43:27 GMT",
+      "source": "Reuters",
+      "source_group": "Reuters"
+    },
+    {
       "title": "Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo hike - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMDRLNzlkUEttb2VuWUFCUTBLV2NndWxvd2pzb0FQN1lfRGtyTEF1WlZEVTVXSVBEMEZ5aFFlNlJDMWhHTFNteWxPakJlc0FCbUUyMHpyYWJ2Vy1RSkhPUlY5cFVxNUFPYzYxenNCc011WkdsSkhRaElIYW95UFFZTWdpU0xEckJ6V2ZEaklLMmtFdTJrMzZtVi1hY0gySlVjOUJOUVhxMXo5QQ?oc=5",
       "published": "Fri, 04 Dec 2026 10:19:58 GMT",
@@ -23,25 +37,11 @@
       "source_group": "Reuters"
     },
     {
-      "title": "IRS Pays Record Award to Whistleblowers in $1 Billion Tax Scam",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-08/irs-pays-record-award-to-whistleblowers-in-1-billion-tax-scam",
-      "published": "Tue, 08 Dec 2026 21:00:09 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
-    },
-    {
-      "title": "US stock rebound fizzles as Nvidia falls further",
-      "link": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
-      "published": "Tue, 08 Dec 2026 17:13:08 GMT",
-      "source": "Financial Times",
-      "source_group": "Financial Times"
-    },
-    {
-      "title": "Singapore still ‘lukewarm’ on financing commodity trading after scandals",
-      "link": "https://www.ft.com/content/1de27eed-6335-4d67-b388-5a53fda9e10b?syn-25a6b1a6=1",
-      "published": "Tue, 08 Dec 2026 12:00:04 GMT",
-      "source": "Financial Times",
-      "source_group": "Financial Times"
+      "title": "India surprises with outsized hike, stays hawkish as inflation risks grow - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX1ExVElCOGptSnllTFctYW9FSVMyNVVlS1h2NHBKUThUc1o2YXNsMmtEYjM5RnYzeG5zTHl4SDczbmtMc05yRmR0V2x1UnR6Zy1NMHNpY2tnTG83SXhPMGN5c2phTTYxUTFQLVJsU1libkh1SXZ5M1BnYkpZcEZOQkJPWE11cEpSMnZhRVZjWFlJZVRUbTNEaHgxb2lodWlncGlpSnB1a0ppby10YVJrS1pPSm9RY3Fza2ZUaFhwdlRTNERKM0MyNGhFQ3gyZw?oc=5",
+      "published": "Fri, 04 Dec 2026 04:34:00 GMT",
+      "source": "Reuters",
+      "source_group": "Reuters"
     }
   ]
 }
