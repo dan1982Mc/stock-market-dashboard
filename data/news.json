@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 08:04 UTC",
+  "updated_at": "2026-12-10 23:40 UTC",
   "tone": "CAUTIOUS / RISK-OFF",
   "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
@@ -16,30 +16,30 @@
       "source_group": "Reuters"
     },
     {
-      "title": "Gold Reverses Gain as Hawkish Fed Signals More Rate Hikes Ahead",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-09/golds-holds-gain-as-traders-assess-fed-signals-on-rate-hikes",
-      "published": "Wed, 09 Dec 2026 23:33:11 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
-    },
-    {
-      "title": "Hargreaves Lansdown client data obtained in cyber attack",
-      "link": "https://www.ft.com/content/f92149cb-ffe5-499d-8135-fec8233b65f0?syn-25a6b1a6=1",
-      "published": "Wed, 09 Dec 2026 18:29:35 GMT",
+      "title": "Keeping up with the Kwarteng",
+      "link": "https://www.ft.com/content/93b5abd9-66db-4515-a4a5-657b0790e313",
+      "published": "Thu, 10 Dec 2026 14:15:03 GMT",
       "source": "Financial Times",
       "source_group": "Financial Times"
     },
     {
-      "title": "Nvidia Warns of 'Material' Fines Over Taiwan Deliveries",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-10/the-china-show-12-10-2026-video",
-      "published": "Thu, 10 Dec 2026 06:40:45 GMT",
+      "title": "Stocks Hit by AI Funding Fears on Fed-Hike Wagers: Markets Wrap",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
+      "published": "Wed, 09 Dec 2026 23:05:36 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
     {
-      "title": "Europe’s Faltering Defense Stocks Rally Needs a New Year Spark",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-10/europe-s-faltering-defense-stocks-rally-needs-a-new-year-spark",
-      "published": "Thu, 10 Dec 2026 06:00:00 GMT",
+      "title": "Latest Oil Market News and Analysis for Dec. 11",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-10/latest-oil-market-news-and-analysis-for-dec-11",
+      "published": "Thu, 10 Dec 2026 23:04:47 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
+    },
+    {
+      "title": "Fake Mamdani Time Cover Stirs Manipulation Fears on Prediction Markets",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-10/fake-mamdani-time-cover-stirs-manipulation-fears-on-prediction-markets",
+      "published": "Thu, 10 Dec 2026 22:23:13 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     }
