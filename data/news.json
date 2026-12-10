@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 05:22 UTC",
+  "updated_at": "2026-12-10 08:04 UTC",
   "tone": "CAUTIOUS / RISK-OFF",
   "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
@@ -9,18 +9,18 @@
   ],
   "articles": [
     {
-      "title": "Sinopec Sees Record Drop in Chinese Oil Demand After Iran War",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-10/sinopec-sees-record-drop-in-chinese-oil-demand-after-iran-war",
-      "published": "Thu, 10 Dec 2026 04:18:16 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
-    },
-    {
       "title": "Fed's Warsh signals dot plot's days are numbered - Reuters",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNVJ0Yjl0ZGJwZmdzTkQ0V0pLQ2dTZXpYdzJBWEN2S0xYSGF0V0NHWW9ES1I4N0ZCTk41NEQ4aE1wWldEcWVMMWxya3RaWWNPN2RKN0I5LTUwcDF0T1FORmtTSDJJbkM1UWpXbGozOWV1WkhYTDhrTzFJNkxmMWRTY0pyTUhSUUdrSjRub2xIdkt4aHlKX2RxeTFYZXZBVEE?oc=5",
       "published": "Wed, 09 Dec 2026 23:15:23 GMT",
       "source": "Reuters",
       "source_group": "Reuters"
+    },
+    {
+      "title": "Gold Reverses Gain as Hawkish Fed Signals More Rate Hikes Ahead",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-09/golds-holds-gain-as-traders-assess-fed-signals-on-rate-hikes",
+      "published": "Wed, 09 Dec 2026 23:33:11 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
     },
     {
       "title": "Hargreaves Lansdown client data obtained in cyber attack",
@@ -30,18 +30,18 @@
       "source_group": "Financial Times"
     },
     {
-      "title": "European shares rise as lower oil supports sentiment; Thysenkrupp falls - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZHRrQmJIN1dqV2t4SHdseWRkNTNCSXFiQTVOZGhfQWNFVDdyNVhHQTQySmNxM3ZjUjhqM080MlA3V1NvaFNlVlp2bmlDdTAzNEUtd1Ytb1JzdHZfd2JGbENtRnlORjR6NzNwVXVZRDJnRUs5NDA5THZRMmh0a1JPWUVldVFKb0ZFSDUwa1JhWWMwOFpuaTlDUXpXUENrb0E3bm5SWmZCXzJKSjlDLW5TOW1QQ0tKeTV4aFE?oc=5",
-      "published": "Tue, 08 Dec 2026 08:28:58 GMT",
-      "source": "Reuters",
-      "source_group": "Reuters"
+      "title": "Nvidia Warns of 'Material' Fines Over Taiwan Deliveries",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-10/the-china-show-12-10-2026-video",
+      "published": "Thu, 10 Dec 2026 06:40:45 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
     },
     {
-      "title": "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5",
-      "published": "Mon, 07 Dec 2026 22:13:10 GMT",
-      "source": "Reuters",
-      "source_group": "Reuters"
+      "title": "Europe’s Faltering Defense Stocks Rally Needs a New Year Spark",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-10/europe-s-faltering-defense-stocks-rally-needs-a-new-year-spark",
+      "published": "Thu, 10 Dec 2026 06:00:00 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
     }
   ]
 }
