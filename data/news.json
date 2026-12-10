@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 21:54 UTC",
+  "updated_at": "2026-12-10 01:14 UTC",
   "tone": "CAUTIOUS / RISK-OFF",
   "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
@@ -9,18 +9,11 @@
   ],
   "articles": [
     {
-      "title": "Fed's Warsh Reassured Bond Investors, BlackRock's Rosenberg Says",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-09/warsh-reassured-bond-investors-blackrock-s-rosenberg-video",
-      "published": "Wed, 09 Dec 2026 20:47:10 GMT",
+      "title": "China’s Biggest Credit Selloff in Years Sparks Contagion Fears",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-09/china-s-biggest-credit-selloff-in-years-sparks-contagion-fears",
+      "published": "Wed, 09 Dec 2026 23:00:00 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
-    },
-    {
-      "title": "US diesel prices expected to remain elevated in 2027 as Iran war reverberates",
-      "link": "https://www.ft.com/content/f060f5eb-465c-4a1e-b752-f9dde645e8d2?syn-25a6b1a6=1",
-      "published": "Tue, 08 Dec 2026 21:41:59 GMT",
-      "source": "Financial Times",
-      "source_group": "Financial Times"
     },
     {
       "title": "Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound - Reuters",
@@ -30,18 +23,25 @@
       "source_group": "Reuters"
     },
     {
-      "title": "India surprises with outsized hike, stays hawkish as inflation risks grow - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX1ExVElCOGptSnllTFctYW9FSVMyNVVlS1h2NHBKUThUc1o2YXNsMmtEYjM5RnYzeG5zTHl4SDczbmtMc05yRmR0V2x1UnR6Zy1NMHNpY2tnTG83SXhPMGN5c2phTTYxUTFQLVJsU1libkh1SXZ5M1BnYkpZcEZOQkJPWE11cEpSMnZhRVZjWFlJZVRUbTNEaHgxb2lodWlncGlpSnB1a0ppby10YVJrS1pPSm9RY3Fza2ZUaFhwdlRTNERKM0MyNGhFQ3gyZw?oc=5",
-      "published": "Fri, 04 Dec 2026 04:34:00 GMT",
+      "title": "Hargreaves Lansdown client data obtained in cyber attack",
+      "link": "https://www.ft.com/content/f92149cb-ffe5-499d-8135-fec8233b65f0?syn-25a6b1a6=1",
+      "published": "Wed, 09 Dec 2026 18:29:35 GMT",
+      "source": "Financial Times",
+      "source_group": "Financial Times"
+    },
+    {
+      "title": "European shares rise as lower oil supports sentiment; Thysenkrupp falls - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZHRrQmJIN1dqV2t4SHdseWRkNTNCSXFiQTVOZGhfQWNFVDdyNVhHQTQySmNxM3ZjUjhqM080MlA3V1NvaFNlVlp2bmlDdTAzNEUtd1Ytb1JzdHZfd2JGbENtRnlORjR6NzNwVXVZRDJnRUs5NDA5THZRMmh0a1JPWUVldVFKb0ZFSDUwa1JhWWMwOFpuaTlDUXpXUENrb0E3bm5SWmZCXzJKSjlDLW5TOW1QQ0tKeTV4aFE?oc=5",
+      "published": "Tue, 08 Dec 2026 08:28:58 GMT",
       "source": "Reuters",
       "source_group": "Reuters"
     },
     {
-      "title": "Colombia President Espriella Says He Was Target of Drone Attack",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-09/colombia-president-espriella-says-he-was-target-of-drone-attack",
-      "published": "Wed, 09 Dec 2026 21:16:26 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
+      "title": "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5",
+      "published": "Mon, 07 Dec 2026 22:13:10 GMT",
+      "source": "Reuters",
+      "source_group": "Reuters"
     }
   ]
 }
