@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 07:23 UTC",
+  "updated_at": "2026-12-11 09:35 UTC",
   "tone": "CAUTIOUS / RISK-OFF",
   "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
@@ -23,23 +23,23 @@
       "source_group": "Financial Times"
     },
     {
-      "title": "FTSE 100 Live Updates: Global Stock Selloff to Extend Into Europe and UK",
-      "link": "https://www.bloomberg.com/news/live-blog/2026-12-11/ftse-100-live-updates-uk-gdp-iip-pound-gilts-bonds-ai-stocks-nvidia-what-s-moving-uk-markets-right-now-markets-today",
-      "published": "Fri, 11 Dec 2026 06:49:38 GMT",
+      "title": "US Stock Index Futures Drop as AI Selloff Extends Into Friday",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-11/us-stock-index-futures-drop-as-ai-selloff-extends-into-friday",
+      "published": "Fri, 11 Dec 2026 09:11:18 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
     {
-      "title": "China Stocks Drop as Selloff Overshadows Policy Pledges",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-11/the-china-show-12-11-2026-video",
-      "published": "Fri, 11 Dec 2026 06:06:33 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
+      "title": "Global tech sell-off deepens",
+      "link": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
+      "published": "Fri, 11 Dec 2026 09:06:16 GMT",
+      "source": "Financial Times",
+      "source_group": "Financial Times"
     },
     {
-      "title": "AI Selloff Sends Asian Stocks Tumbling",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-11/ai-selloff-sends-asian-stocks-tumbling-video",
-      "published": "Fri, 11 Dec 2026 05:52:27 GMT",
+      "title": "IEA Sees Russian Refining at Decades Low After Ukrainian Attacks",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-11/iea-sees-russian-refining-at-decades-low-after-ukrainian-attacks",
+      "published": "Fri, 11 Dec 2026 09:00:00 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     }
