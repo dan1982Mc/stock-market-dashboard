@@ -1,18 +1,19 @@
 {
-  "updated_at": "2026-12-11 04:02 UTC",
+  "updated_at": "2026-12-11 07:23 UTC",
   "tone": "CAUTIOUS / RISK-OFF",
-  "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 2 source groups are used; market indicators remain the primary signal.",
+  "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
     "Bloomberg",
-    "Financial Times"
+    "Financial Times",
+    "Reuters"
   ],
   "articles": [
     {
-      "title": "AI Selloff Drags Asian Stocks Lower, Bonds Climb: Markets Wrap",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates",
-      "published": "Thu, 10 Dec 2026 22:22:23 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
+      "title": "Fed's Warsh signals dot plot's days are numbered - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNVJ0Yjl0ZGJwZmdzTkQ0V0pLQ2dTZXpYdzJBWEN2S0xYSGF0V0NHWW9ES1I4N0ZCTk41NEQ4aE1wWldEcWVMMWxya3RaWWNPN2RKN0I5LTUwcDF0T1FORmtTSDJJbkM1UWpXbGozOWV1WkhYTDhrTzFJNkxmMWRTY0pyTUhSUUdrSjRub2xIdkt4aHlKX2RxeTFYZXZBVEE?oc=5",
+      "published": "Wed, 09 Dec 2026 23:15:23 GMT",
+      "source": "Reuters",
+      "source_group": "Reuters"
     },
     {
       "title": "Keeping up with the Kwarteng",
@@ -22,28 +23,25 @@
       "source_group": "Financial Times"
     },
     {
-      "title": "India Mutual Fund Investors Turn to Gold Amid November Stock Rally",
-      "link": "https://www.bloomberg.com/news/newsletters/2026-12-11/india-mutual-fund-investors-turn-to-gold-amid-november-stock-rally",
-      "published": "Fri, 11 Dec 2026 02:30:52 GMT",
+      "title": "FTSE 100 Live Updates: Global Stock Selloff to Extend Into Europe and UK",
+      "link": "https://www.bloomberg.com/news/live-blog/2026-12-11/ftse-100-live-updates-uk-gdp-iip-pound-gilts-bonds-ai-stocks-nvidia-what-s-moving-uk-markets-right-now-markets-today",
+      "published": "Fri, 11 Dec 2026 06:49:38 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
     {
-      "title": "Australia Lowers Bond Issuance Plan as Yields Remain Elevated",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-11/australia-lowers-bond-issuance-plan-as-yields-remain-elevated",
-      "published": "Fri, 11 Dec 2026 01:54:44 GMT",
+      "title": "China Stocks Drop as Selloff Overshadows Policy Pledges",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-11/the-china-show-12-11-2026-video",
+      "published": "Fri, 11 Dec 2026 06:06:33 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
     {
-      "title": "Gold Extends Drop as Stubborn US Inflation Fuels Rate-Hike Bets",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-10/gold-holds-decline-as-stubborn-us-inflation-fuels-rate-hike-bets",
-      "published": "Thu, 10 Dec 2026 23:35:47 GMT",
+      "title": "AI Selloff Sends Asian Stocks Tumbling",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-11/ai-selloff-sends-asian-stocks-tumbling-video",
+      "published": "Fri, 11 Dec 2026 05:52:27 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     }
-  ],
-  "source_warnings": [
-    "Reuters: HTTP Error 429: Too Many Requests"
   ]
 }
