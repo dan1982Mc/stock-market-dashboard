@@ -1,11 +1,10 @@
 {
-  "updated_at": "2026-12-12 07:20 UTC",
+  "updated_at": "2026-12-12 10:01 UTC",
   "tone": "MIXED",
-  "summary": "News is mixed across the main market and macro themes. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
+  "summary": "News is mixed across the main market and macro themes. 5 distinct headlines from 2 source groups are used; market indicators remain the primary signal.",
   "sources": [
     "Bloomberg",
-    "Financial Times",
-    "Reuters"
+    "Financial Times"
   ],
   "articles": [
     {
@@ -16,20 +15,6 @@
       "source_group": "Financial Times"
     },
     {
-      "title": "Fed's Warsh signals dot plot's days are numbered - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNVJ0Yjl0ZGJwZmdzTkQ0V0pLQ2dTZXpYdzJBWEN2S0xYSGF0V0NHWW9ES1I4N0ZCTk41NEQ4aE1wWldEcWVMMWxya3RaWWNPN2RKN0I5LTUwcDF0T1FORmtTSDJJbkM1UWpXbGozOWV1WkhYTDhrTzFJNkxmMWRTY0pyTUhSUUdrSjRub2xIdkt4aHlKX2RxeTFYZXZBVEE?oc=5",
-      "published": "Wed, 09 Dec 2026 23:15:23 GMT",
-      "source": "Reuters",
-      "source_group": "Reuters"
-    },
-    {
-      "title": "US Stocks Rally After Thursday’s Rout as Oil Falls, Tech Gains",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-11/us-stock-index-futures-drop-as-ai-selloff-extends-into-friday",
-      "published": "Fri, 11 Dec 2026 09:11:18 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
-    },
-    {
       "title": "Latin American Currencies, South African Rand Lead EMFX Rebound",
       "link": "https://www.bloomberg.com/news/articles/2026-12-11/em-stocks-currencies-drop-on-worries-over-ai-higher-us-rates",
       "published": "Fri, 11 Dec 2026 03:31:14 GMT",
@@ -37,11 +22,28 @@
       "source_group": "Bloomberg"
     },
     {
-      "title": "Bank of Canada's new forecasting model contributes to more aggressive rate hikes - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZGZEWnhUNWJFSkdJZFU0WXF5Z0FTX1YzMHlFbEk5WGdGVnZwUXF6WHFKZlZPRUVyWWNlTzBfMHZ3cnNiTlo5UHBKRGN4XzVZNVphb0xJUWE4dFFYcEpfMkFLQUIyU2xvcTBOY0xCR1liRFBJYk1qRklqY1Z3c2VtWmtxQ2U3cUhCZTljVFF2S2dTMVI1Q3Jsdk1RS1hhYmZTaWFBOE1qWHczckpZbHdOazlKQlZnRnBNMk83cTByaXgwQQ?oc=5",
-      "published": "Thu, 10 Dec 2026 17:42:21 GMT",
-      "source": "Reuters",
-      "source_group": "Reuters"
+      "title": "US stocks recover after sell-off",
+      "link": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
+      "published": "Fri, 11 Dec 2026 21:09:56 GMT",
+      "source": "Financial Times",
+      "source_group": "Financial Times"
+    },
+    {
+      "title": "Dude, where’s my Santa rally?",
+      "link": "https://www.ft.com/content/37fd131b-aa5e-4ce3-923a-0e01fcc0209d?syn-25a6b1a6=1",
+      "published": "Fri, 11 Dec 2026 15:52:09 GMT",
+      "source": "Financial Times",
+      "source_group": "Financial Times"
+    },
+    {
+      "title": "CMBS Bondholders Suffer 100% Loss in Unprecedented Wipeout",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-11/cmbs-bondholders-suffer-100-loss-in-unprecedented-wipeout",
+      "published": "Fri, 11 Dec 2026 23:36:40 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
     }
+  ],
+  "source_warnings": [
+    "Reuters: HTTP Error 429: Too Many Requests"
   ]
 }
