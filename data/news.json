@@ -1,13 +1,20 @@
 {
-  "updated_at": "2026-12-11 09:35 UTC",
-  "tone": "CAUTIOUS / RISK-OFF",
-  "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
+  "updated_at": "2026-12-12 00:00 UTC",
+  "tone": "MIXED",
+  "summary": "News is mixed across the main market and macro themes. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
     "Bloomberg",
     "Financial Times",
     "Reuters"
   ],
   "articles": [
+    {
+      "title": "Oil tumbles to four-month low over Iran peace hopes",
+      "link": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1",
+      "published": "Fri, 11 Dec 2026 21:04:24 GMT",
+      "source": "Financial Times",
+      "source_group": "Financial Times"
+    },
     {
       "title": "Fed's Warsh signals dot plot's days are numbered - Reuters",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNVJ0Yjl0ZGJwZmdzTkQ0V0pLQ2dTZXpYdzJBWEN2S0xYSGF0V0NHWW9ES1I4N0ZCTk41NEQ4aE1wWldEcWVMMWxya3RaWWNPN2RKN0I5LTUwcDF0T1FORmtTSDJJbkM1UWpXbGozOWV1WkhYTDhrTzFJNkxmMWRTY0pyTUhSUUdrSjRub2xIdkt4aHlKX2RxeTFYZXZBVEE?oc=5",
@@ -16,32 +23,25 @@
       "source_group": "Reuters"
     },
     {
-      "title": "Keeping up with the Kwarteng",
-      "link": "https://www.ft.com/content/93b5abd9-66db-4515-a4a5-657b0790e313",
-      "published": "Thu, 10 Dec 2026 14:15:03 GMT",
-      "source": "Financial Times",
-      "source_group": "Financial Times"
-    },
-    {
-      "title": "US Stock Index Futures Drop as AI Selloff Extends Into Friday",
+      "title": "US Stocks Rally After Thursday’s Rout as Oil Falls, Tech Gains",
       "link": "https://www.bloomberg.com/news/articles/2026-12-11/us-stock-index-futures-drop-as-ai-selloff-extends-into-friday",
       "published": "Fri, 11 Dec 2026 09:11:18 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
     {
-      "title": "Global tech sell-off deepens",
-      "link": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
-      "published": "Fri, 11 Dec 2026 09:06:16 GMT",
-      "source": "Financial Times",
-      "source_group": "Financial Times"
-    },
-    {
-      "title": "IEA Sees Russian Refining at Decades Low After Ukrainian Attacks",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-11/iea-sees-russian-refining-at-decades-low-after-ukrainian-attacks",
-      "published": "Fri, 11 Dec 2026 09:00:00 GMT",
+      "title": "Latin American Currencies, South African Rand Lead EMFX Rebound",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-11/em-stocks-currencies-drop-on-worries-over-ai-higher-us-rates",
+      "published": "Fri, 11 Dec 2026 03:31:14 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
+    },
+    {
+      "title": "Bank of Canada's new forecasting model contributes to more aggressive rate hikes - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZGZEWnhUNWJFSkdJZFU0WXF5Z0FTX1YzMHlFbEk5WGdGVnZwUXF6WHFKZlZPRUVyWWNlTzBfMHZ3cnNiTlo5UHBKRGN4XzVZNVphb0xJUWE4dFFYcEpfMkFLQUIyU2xvcTBOY0xCR1liRFBJYk1qRklqY1Z3c2VtWmtxQ2U3cUhCZTljVFF2S2dTMVI1Q3Jsdk1RS1hhYmZTaWFBOE1qWHczckpZbHdOazlKQlZnRnBNMk83cTByaXgwQQ?oc=5",
+      "published": "Thu, 10 Dec 2026 17:42:21 GMT",
+      "source": "Reuters",
+      "source_group": "Reuters"
     }
   ]
 }
