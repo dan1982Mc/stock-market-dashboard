@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 11:46 UTC",
+  "updated_at": "2026-12-15 14:34 UTC",
   "tone": "CAUTIOUS / RISK-OFF",
   "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
@@ -9,37 +9,37 @@
   ],
   "articles": [
     {
-      "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
-      "published": "Thu, 10 Dec 2026 05:09:36 GMT",
+      "title": "Bank of England set to raise rates again to tackle Iran war inflation risks - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZEdiZUlfZ0tEOTNlWHh0UEpqeW9fMWNjY2ozMDRvcGl2dV9selFLdEI4cUtubV9nc1hyZkJLREllV19VQ2UxazIyODk5RTlSWGNVbVpJNXVscXBuc0RDZzZjbWlLQjFrdS1ZOUpJMHEwMGFtVTFaUmVHMUpLVjh6VmRUNWhBLS1zS1E1WFduSzFyTjBBM2JDUHhMUmY1dTNHQndlWFpkMzFiLTdrZXZ4VkctV1B4eTIwM0ltVUVKdTViMDJ4N3llNHFBcXp2N0NMdm5zeEtTWHJMeWZIdXRsUQ?oc=5",
+      "published": "Mon, 14 Dec 2026 07:23:21 GMT",
       "source": "Reuters",
       "source_group": "Reuters"
     },
     {
-      "title": "BlackRock Warns Nigeria Election Poses Risk to Credit Profile",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-15/blackrock-warns-nigeria-election-poses-risk-to-credit-profile",
-      "published": "Tue, 15 Dec 2026 11:30:40 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
-    },
-    {
-      "title": "US stocks sink as ‘Santa rally’ fades",
-      "link": "https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070?syn-25a6b1a6=1",
-      "published": "Mon, 14 Dec 2026 21:26:05 GMT",
+      "title": "Punting on a Santa rally?",
+      "link": "https://www.ft.com/content/c72d8afa-3b3f-46ad-a738-8876381d3fcf",
+      "published": "Tue, 15 Dec 2026 13:39:08 GMT",
       "source": "Financial Times",
       "source_group": "Financial Times"
     },
     {
-      "title": "VIEW Fed unanimously raises rates; Treasury yields pull back - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYm1zeERaeTgxcy1oSkRKMVhxRGlVYlBiOFVJZUpuM2VzWWRreW9xZnc2VUpudnExUHpRV2lrd3cwNHUzZUdfaUdmai1qMkNSS2dDTDdTRkR5M0RfcUR1UGdnNDA1X05IVm1zWnVRYVhzSDdic2htVVlYSWlRaE9PdFVTdDVFWU9PVU5pVVl0Uk51bk5zXzg3ajNmaw?oc=5",
-      "published": "Wed, 09 Dec 2026 22:21:45 GMT",
-      "source": "Reuters",
-      "source_group": "Reuters"
+      "title": "US-China Trade Truce Heading for Extension, USTR Greer Says",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-15/us-china-trade-truce-heading-for-extension-ustr-greer-video",
+      "published": "Tue, 15 Dec 2026 13:55:53 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
     },
     {
-      "title": "US Shale Turns to Deep Oil Drilling to Defend Energy Dominance",
-      "link": "https://www.bloomberg.com/news/features/2026-12-15/us-shale-turns-to-deep-oil-drilling-to-defend-energy-dominance",
-      "published": "Tue, 15 Dec 2026 11:00:10 GMT",
+      "title": "Russia's Oil Exports to Syria Resume Even as Total Shipments Fall",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-15/russia-s-oil-exports-to-syria-resume-even-as-total-shipments-fall",
+      "published": "Tue, 15 Dec 2026 13:51:42 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
+    },
+    {
+      "title": "Key US PPI Gauge Shows Persistent Inflation Pressures",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-15/key-us-ppi-gauge-shows-persistent-inflation-pressures-video",
+      "published": "Tue, 15 Dec 2026 13:47:58 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     }
