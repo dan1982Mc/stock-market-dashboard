@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16 08:53 UTC",
-  "tone": "MIXED",
-  "summary": "News is mixed across the main market and macro themes. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
+  "updated_at": "2026-12-16 17:41 UTC",
+  "tone": "CAUTIOUS / RISK-OFF",
+  "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
     "Bloomberg",
     "Financial Times",
@@ -16,32 +16,32 @@
       "source_group": "Reuters"
     },
     {
-      "title": "Strong Stocks Rebound Is No Green Light: Market Analysis",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-16/strong-stocks-rebound-is-no-green-light-3-minutes-mliv-video",
-      "published": "Wed, 16 Dec 2026 08:25:35 GMT",
+      "title": "Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-16/iran-broadens-tanker-attacks-but-oil-flows-are-holding-strong",
+      "published": "Wed, 16 Dec 2026 17:26:50 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
     {
-      "title": "EU and UK close to steel tariffs deal, says Brussels trade negotiator",
-      "link": "https://www.ft.com/content/eda016ec-f37c-49dc-9dff-201f8d81d844?syn-25a6b1a6=1",
-      "published": "Wed, 16 Dec 2026 05:00:15 GMT",
+      "title": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
+      "link": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1",
+      "published": "Wed, 16 Dec 2026 16:36:33 GMT",
       "source": "Financial Times",
       "source_group": "Financial Times"
     },
     {
-      "title": "Copper Rebounds From One-Year Low on Risks to Chinese Imports",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-16/copper-rebounds-from-one-year-low-on-risks-to-chinese-imports",
-      "published": "Wed, 16 Dec 2026 03:22:41 GMT",
+      "title": "US Stock Rally Steadies With Technology Shares Leading Gains",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-16/us-stock-futures-climb-as-anthropic-rally-energizes-ai-trade",
+      "published": "Wed, 16 Dec 2026 12:57:58 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
     {
-      "title": "Punting on a Santa rally?",
-      "link": "https://www.ft.com/content/c72d8afa-3b3f-46ad-a738-8876381d3fcf",
-      "published": "Tue, 15 Dec 2026 13:39:08 GMT",
-      "source": "Financial Times",
-      "source_group": "Financial Times"
+      "title": "World stocks wobble as Santa rally hopes fade, dollar shines - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5",
+      "published": "Wed, 16 Dec 2026 13:41:41 GMT",
+      "source": "Reuters",
+      "source_group": "Reuters"
     }
   ]
 }
