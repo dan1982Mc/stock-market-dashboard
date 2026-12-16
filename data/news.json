@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 17:41 UTC",
+  "updated_at": "2026-12-16 20:07 UTC",
   "tone": "CAUTIOUS / RISK-OFF",
   "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
@@ -16,13 +16,6 @@
       "source_group": "Reuters"
     },
     {
-      "title": "Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-16/iran-broadens-tanker-attacks-but-oil-flows-are-holding-strong",
-      "published": "Wed, 16 Dec 2026 17:26:50 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
-    },
-    {
       "title": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
       "link": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1",
       "published": "Wed, 16 Dec 2026 16:36:33 GMT",
@@ -30,18 +23,25 @@
       "source_group": "Financial Times"
     },
     {
-      "title": "US Stock Rally Steadies With Technology Shares Leading Gains",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-16/us-stock-futures-climb-as-anthropic-rally-energizes-ai-trade",
-      "published": "Wed, 16 Dec 2026 12:57:58 GMT",
+      "title": "Soldier’s $400,000 Maduro Bet Profit Dwarfed Others’, US Says",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-16/soldier-s-400-000-maduro-bet-profit-dwarfed-others-us-says",
+      "published": "Wed, 16 Dec 2026 17:36:37 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
     {
-      "title": "World stocks wobble as Santa rally hopes fade, dollar shines - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5",
-      "published": "Wed, 16 Dec 2026 13:41:41 GMT",
-      "source": "Reuters",
-      "source_group": "Reuters"
+      "title": "Dollar Jumps to Highest Since Trump’s 2025 Tariffs Unveiled",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-16/dollar-inches-closer-to-erasing-losses-from-2025-trump-tariffs",
+      "published": "Wed, 16 Dec 2026 17:00:12 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
+    },
+    {
+      "title": "Top Fed official warns of threat to financial stability from AI boom",
+      "link": "https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1",
+      "published": "Wed, 16 Dec 2026 16:29:09 GMT",
+      "source": "Financial Times",
+      "source_group": "Financial Times"
     }
   ]
 }
