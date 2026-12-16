@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 04:54 UTC",
+  "updated_at": "2026-12-16 07:15 UTC",
   "tone": "MIXED",
   "summary": "News is mixed across the main market and macro themes. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
@@ -16,9 +16,16 @@
       "source_group": "Reuters"
     },
     {
-      "title": "Copper Rebounds From One-Year Low on Risks to Chinese Imports",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-16/copper-rebounds-from-one-year-low-on-risks-to-chinese-imports",
-      "published": "Wed, 16 Dec 2026 03:22:41 GMT",
+      "title": "EU and UK close to steel tariffs deal, says Brussels trade negotiator",
+      "link": "https://www.ft.com/content/eda016ec-f37c-49dc-9dff-201f8d81d844?syn-25a6b1a6=1",
+      "published": "Wed, 16 Dec 2026 05:00:15 GMT",
+      "source": "Financial Times",
+      "source_group": "Financial Times"
+    },
+    {
+      "title": "Tech Leads Rebound in Stocks, Bitcoin Extends Drop: Markets Wrap",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
+      "published": "Tue, 15 Dec 2026 22:06:31 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
@@ -30,16 +37,9 @@
       "source_group": "Financial Times"
     },
     {
-      "title": "Asian stocks fall sharply as worries over AI trade, US rate hikes swirl - Reuters",
+      "title": "Asian stocks struggle as worries over AI trade, US rate hikes weigh - Reuters",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5",
-      "published": "Wed, 16 Dec 2026 02:07:14 GMT",
-      "source": "Reuters",
-      "source_group": "Reuters"
-    },
-    {
-      "title": "Bank of America, others to pay $408 million to US cities in municipal bonds case - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOajJ4M2FMWDBJMHZhcUJBVTJ5bzB0akZwb0pxSmc2bDNENFBnc3RqbFhHZ2VtQ0NMRnJVZXpkX3U1U1BCQldDREROX2RGMkVPOGMyMGxLMWl5TVdNZjQ1d0piWUczVGF4ZTctVE5WblVvTkJkWWhzendTbFdRVWhja0xMc3ZZeWxsTkVBZGwxOGxaRVQ3TC1MWjBJYWNiTFFKMURBT1ExR0szcERUcnFqYk5iRGxvSWVKZnhF?oc=5",
-      "published": "Tue, 15 Dec 2026 17:56:33 GMT",
+      "published": "Wed, 16 Dec 2026 04:12:07 GMT",
       "source": "Reuters",
       "source_group": "Reuters"
     }
