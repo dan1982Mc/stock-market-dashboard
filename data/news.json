@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 07:15 UTC",
+  "updated_at": "2026-12-16 08:53 UTC",
   "tone": "MIXED",
   "summary": "News is mixed across the main market and macro themes. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
@@ -16,6 +16,13 @@
       "source_group": "Reuters"
     },
     {
+      "title": "Strong Stocks Rebound Is No Green Light: Market Analysis",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-16/strong-stocks-rebound-is-no-green-light-3-minutes-mliv-video",
+      "published": "Wed, 16 Dec 2026 08:25:35 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
+    },
+    {
       "title": "EU and UK close to steel tariffs deal, says Brussels trade negotiator",
       "link": "https://www.ft.com/content/eda016ec-f37c-49dc-9dff-201f8d81d844?syn-25a6b1a6=1",
       "published": "Wed, 16 Dec 2026 05:00:15 GMT",
@@ -23,9 +30,9 @@
       "source_group": "Financial Times"
     },
     {
-      "title": "Tech Leads Rebound in Stocks, Bitcoin Extends Drop: Markets Wrap",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
-      "published": "Tue, 15 Dec 2026 22:06:31 GMT",
+      "title": "Copper Rebounds From One-Year Low on Risks to Chinese Imports",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-16/copper-rebounds-from-one-year-low-on-risks-to-chinese-imports",
+      "published": "Wed, 16 Dec 2026 03:22:41 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
@@ -35,13 +42,6 @@
       "published": "Tue, 15 Dec 2026 13:39:08 GMT",
       "source": "Financial Times",
       "source_group": "Financial Times"
-    },
-    {
-      "title": "Asian stocks struggle as worries over AI trade, US rate hikes weigh - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5",
-      "published": "Wed, 16 Dec 2026 04:12:07 GMT",
-      "source": "Reuters",
-      "source_group": "Reuters"
     }
   ]
 }
