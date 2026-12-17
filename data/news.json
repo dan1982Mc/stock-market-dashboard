@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 17:01 UTC",
+  "updated_at": "2026-12-17 19:28 UTC",
   "tone": "CAUTIOUS / RISK-OFF",
   "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
@@ -23,16 +23,9 @@
       "source_group": "Financial Times"
     },
     {
-      "title": "Julius Baer Settles With Staffer Who Alleged Iran, Russia Ties",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-17/julius-baer-settles-with-staffer-who-alleged-iran-russia-ties",
-      "published": "Thu, 17 Dec 2026 14:18:24 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
-    },
-    {
-      "title": "Buyout Bankers Limp Toward 2027 With LBO Forecasts Fading",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-17/buyout-bankers-limp-toward-2027-with-forecasts-fading-for-lbos",
-      "published": "Thu, 17 Dec 2026 10:10:44 GMT",
+      "title": "Copper Jumps as Bearish Traders Take Profit After Heavy Selloff",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-17/copper-extends-rebound-as-rally-in-tech-stocks-bolsters-demand",
+      "published": "Thu, 17 Dec 2026 03:11:25 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
@@ -40,6 +33,13 @@
       "title": "Fed's Bowman closely watching inflation for clues on next interest rate move - Reuters",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc3BLRV9PT2NXMXNkQW5hNEJiYmVjQzQ0bHhLU20yNHVfaFBXSzAwOTQ0bXZmM3RqSi1VNGN1RU5EeUhrOGs4STMzRUNMTnVzN1FZcXJuTnNhOWZueEZBeDJrV2ctMGo1UGhiM2x3R1dLdnRZTHphd0l3SDVBLTRGYlFGTGpVYVRxdmJDMWszR04zMEljWUdUTE9DV09kMlFfaUJnZzB2cVFmZjZXNjRRTA?oc=5",
       "published": "Wed, 16 Dec 2026 16:06:43 GMT",
+      "source": "Reuters",
+      "source_group": "Reuters"
+    },
+    {
+      "title": "Stocks fall with energy shares, US Treasury yields dip - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5",
+      "published": "Tue, 15 Dec 2026 23:05:06 GMT",
       "source": "Reuters",
       "source_group": "Reuters"
     }
