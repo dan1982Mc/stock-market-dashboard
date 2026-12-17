@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17 00:45 UTC",
-  "tone": "CAUTIOUS / RISK-OFF",
-  "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
+  "updated_at": "2026-12-17 13:54 UTC",
+  "tone": "MIXED",
+  "summary": "News is mixed across the main market and macro themes. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
     "Bloomberg",
     "Financial Times",
@@ -9,25 +9,11 @@
   ],
   "articles": [
     {
-      "title": "Bank of England set to raise rates again to tackle Iran war inflation risks - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZEdiZUlfZ0tEOTNlWHh0UEpqeW9fMWNjY2ozMDRvcGl2dV9selFLdEI4cUtubV9nc1hyZkJLREllV19VQ2UxazIyODk5RTlSWGNVbVpJNXVscXBuc0RDZzZjbWlLQjFrdS1ZOUpJMHEwMGFtVTFaUmVHMUpLVjh6VmRUNWhBLS1zS1E1WFduSzFyTjBBM2JDUHhMUmY1dTNHQndlWFpkMzFiLTdrZXZ4VkctV1B4eTIwM0ltVUVKdTViMDJ4N3llNHFBcXp2N0NMdm5zeEtTWHJMeWZIdXRsUQ?oc=5",
-      "published": "Mon, 14 Dec 2026 07:23:21 GMT",
+      "title": "Morning Bid: Santa rally? Don't think he got the memo - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwRTE3bU1HeEFjTThHLXdCZVR1SzgxUC1HUEJLallLTWVpTllyd1R6Q20ySjlUUU5zX19wUDZFZVFJUkM1cWFsQzR1eGRUc1BRTjhnT1VlQVZSNms5OUJYQll0cXhBckJvN2hYbEFQbXhRdV9qSUgwWGRvRm1nTU0?oc=5",
+      "published": "Wed, 16 Dec 2026 05:36:24 GMT",
       "source": "Reuters",
       "source_group": "Reuters"
-    },
-    {
-      "title": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
-      "link": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1",
-      "published": "Wed, 16 Dec 2026 16:36:33 GMT",
-      "source": "Financial Times",
-      "source_group": "Financial Times"
-    },
-    {
-      "title": "Chinese Bonds Set to Smash Records After Yields Dip Below 1.5%",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-16/chinese-bonds-set-to-smash-more-records-in-2027-with-easing-eyed",
-      "published": "Wed, 16 Dec 2026 23:00:00 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
     },
     {
       "title": "Top Fed official warns of threat to financial stability from AI boom",
@@ -37,11 +23,25 @@
       "source_group": "Financial Times"
     },
     {
-      "title": "Dollar Jumps to Highest Since Trump’s 2025 Tariffs Unveiled",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-16/dollar-inches-closer-to-erasing-losses-from-2025-trump-tariffs",
-      "published": "Wed, 16 Dec 2026 17:00:12 GMT",
+      "title": "Burnham's 10-Year Vision for UK, Stocks Rally on Wave of AI Deals",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-17/the-opening-trade-12-17-2026-video",
+      "published": "Thu, 17 Dec 2026 11:44:56 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
+    },
+    {
+      "title": "Indonesia central bank surprises with rate hike to defend 'too cheap' rupiah - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNUl2UWYtQVdHVG9DWGxWMC1HVl94OG0wenpiVWNjT1JzX3c3Wi1ROXhKWHFITmZIcWwxbFRIVjhldG93OENNeWdfWUpWaVZOeWIwLWhBZWVlekZQVE10T1JEV3lmdWN2VjNpTGxEWnd4cF9fNTZabFpLUkNHUDkxSVptcEZhY1NQQUZYOWo5QXdSeXRoTWg1VlJqRTAxR2dIZnZNRU52a0d3RGhRLTlv?oc=5",
+      "published": "Wed, 16 Dec 2026 20:07:02 GMT",
+      "source": "Reuters",
+      "source_group": "Reuters"
+    },
+    {
+      "title": "Fed's Bowman closely watching inflation for clues on next interest rate move - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc3BLRV9PT2NXMXNkQW5hNEJiYmVjQzQ0bHhLU20yNHVfaFBXSzAwOTQ0bXZmM3RqSi1VNGN1RU5EeUhrOGs4STMzRUNMTnVzN1FZcXJuTnNhOWZueEZBeDJrV2ctMGo1UGhiM2x3R1dLdnRZTHphd0l3SDVBLTRGYlFGTGpVYVRxdmJDMWszR04zMEljWUdUTE9DV09kMlFfaUJnZzB2cVFmZjZXNjRRTA?oc=5",
+      "published": "Wed, 16 Dec 2026 16:06:43 GMT",
+      "source": "Reuters",
+      "source_group": "Reuters"
     }
   ]
 }
