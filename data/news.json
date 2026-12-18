@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 22:40 UTC",
+  "updated_at": "2026-12-18 13:30 UTC",
   "tone": "MIXED",
   "summary": "News is mixed across the main market and macro themes. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
@@ -9,23 +9,16 @@
   ],
   "articles": [
     {
-      "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
-      "published": "Fri, 11 Dec 2026 00:27:58 GMT",
+      "title": "European shares rebound as tech, commodity stocks gain; ECB raises rates - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcHZmRGNyVjVzOG5TN3dfMFY1Q3hRSEtNQjViejdCUnJhZjZMU3EyNTJlY0Y2UW1GNG9iTzZpT3BwT09sM3RuWnZ5V1A0UW9yUXpVb1RiblpfeVpNSk15T3VORkJqcDNFLVQteG9SMlNBRFlzNlY2R2w4NGdSM3p4QVNFM3RMdUhKbmN6cUFtZy1TanFWRmNIRHR4TmZLQ2Z1VzVrNVdibw?oc=5",
+      "published": "Thu, 17 Dec 2026 17:41:28 GMT",
       "source": "Reuters",
       "source_group": "Reuters"
     },
     {
-      "title": "Top Fed official warns of threat to financial stability from AI boom",
-      "link": "https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1",
-      "published": "Wed, 16 Dec 2026 21:01:39 GMT",
-      "source": "Financial Times",
-      "source_group": "Financial Times"
-    },
-    {
-      "title": "Micron Slides Despite Record Earnings as Chip Stocks Stage Historic Rally | Closing Bell",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-17/micron-slides-despite-record-earnings-closing-bell-video",
-      "published": "Thu, 17 Dec 2026 21:29:10 GMT",
+      "title": "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
+      "published": "Thu, 17 Dec 2026 22:19:55 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
@@ -37,11 +30,18 @@
       "source_group": "Financial Times"
     },
     {
-      "title": "Fed's Bowman closely watching inflation for clues on next interest rate move - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc3BLRV9PT2NXMXNkQW5hNEJiYmVjQzQ0bHhLU20yNHVfaFBXSzAwOTQ0bXZmM3RqSi1VNGN1RU5EeUhrOGs4STMzRUNMTnVzN1FZcXJuTnNhOWZueEZBeDJrV2ctMGo1UGhiM2x3R1dLdnRZTHphd0l3SDVBLTRGYlFGTGpVYVRxdmJDMWszR04zMEljWUdUTE9DV09kMlFfaUJnZzB2cVFmZjZXNjRRTA?oc=5",
-      "published": "Wed, 16 Dec 2026 16:06:43 GMT",
-      "source": "Reuters",
-      "source_group": "Reuters"
+      "title": "Italy’s stance on climate reforms may risk EU budget talks, Sweden warns",
+      "link": "https://www.ft.com/content/477b6ef2-2cef-41b4-97bf-412c18f935e6?syn-25a6b1a6=1",
+      "published": "Fri, 18 Dec 2026 06:00:02 GMT",
+      "source": "Financial Times",
+      "source_group": "Financial Times"
+    },
+    {
+      "title": "Private equity investor Hg explores selling software businesses",
+      "link": "https://www.ft.com/content/0a8b0521-ac31-436c-a545-03541c885a8b?syn-25a6b1a6=1",
+      "published": "Fri, 18 Dec 2026 05:00:13 GMT",
+      "source": "Financial Times",
+      "source_group": "Financial Times"
     }
   ]
 }
