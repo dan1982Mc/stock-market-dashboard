@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 20:01 UTC",
+  "updated_at": "2026-12-21 22:18 UTC",
   "tone": "MIXED",
   "summary": "News is mixed across the main market and macro themes. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
@@ -9,16 +9,16 @@
   ],
   "articles": [
     {
-      "title": "S&P 500 Eyes Best Four-Day Rally Since 2025 as Tech Fuels Gains",
+      "title": "S&P 500 Notches Best Four-Day Rally Since 2025 on Tech Gains",
       "link": "https://www.bloomberg.com/news/articles/2026-12-21/us-stock-futures-rise-as-megacap-tech-fuels-year-end-rally-hopes",
       "published": "Mon, 21 Dec 2026 13:48:08 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
     {
-      "title": "Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5",
-      "published": "Thu, 17 Dec 2026 23:22:57 GMT",
+      "title": "Traders brace for more rate hikes as ECB and BoE flag inflation risks - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONlYxLWpEMllWb3diNHVxTFJFdGFMRkNkMEk1NzFBemxUbXNweWpnaDlFUkxqSWJwRTB2Sk93WGtldXlvRDY4VHhndU90Rk1jNzFtV2JBcGFrc1Y5bllycC1ZWGM5MU9BMWNQY09wdk84bzJIQjRMOThlOHVydkhad2I4ZU1DbW80czdQNEh4Tl81amtyeU12dDg4R2t3dUlGVEdUMVdWTTludHc?oc=5",
+      "published": "Thu, 17 Dec 2026 17:12:52 GMT",
       "source": "Reuters",
       "source_group": "Reuters"
     },
@@ -30,16 +30,16 @@
       "source_group": "Financial Times"
     },
     {
-      "title": "Morgan Stanley’s Wilson Says Path Clear for Robust S&P 500 Rally",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-21/morgan-stanley-s-wilson-says-path-clear-for-robust-s-p-500-rally",
-      "published": "Mon, 21 Dec 2026 19:22:13 GMT",
+      "title": "Historian Adam Tooze: Are We on the Brink of Another World War?",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-21/historian-adam-tooze-are-we-on-the-brink-of-another-world-war",
+      "published": "Mon, 21 Dec 2026 20:28:45 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
     {
-      "title": "EU Set to Cut Tariffs on Venezuelan Goods as Trade Surges",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-21/eu-set-to-cut-tariffs-on-venezuelan-goods-as-trade-surges",
-      "published": "Mon, 21 Dec 2026 17:49:26 GMT",
+      "title": "Anthropic Sinks as Investors Sell Nasdaq 100 Inclusion Rally",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak",
+      "published": "Mon, 21 Dec 2026 15:30:52 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     }
