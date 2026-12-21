@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 22:39 UTC",
+  "updated_at": "2026-12-21 16:27 UTC",
   "tone": "MIXED",
   "summary": "News is mixed across the main market and macro themes. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
@@ -11,37 +11,37 @@
     {
       "title": "Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike - Reuters",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5",
-      "published": "Thu, 17 Dec 2026 22:29:27 GMT",
+      "published": "Thu, 17 Dec 2026 23:22:57 GMT",
       "source": "Reuters",
       "source_group": "Reuters"
     },
     {
-      "title": "US Stocks Rally for Third Day on AI Ebullience: Markets Wrap",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
-      "published": "Thu, 17 Dec 2026 22:19:55 GMT",
+      "title": "Gold Slips as Energy Prices Lift Yields Before US Inflation Data",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-20/gold-steadies-as-traders-track-higher-dollar-ahead-of-key-data",
+      "published": "Sun, 20 Dec 2026 23:44:11 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
     {
-      "title": "Citi duped by staff to take on client owned by sanctioned bank, US alleges",
-      "link": "https://www.ft.com/content/2c74d4a4-008d-412b-96cf-ba8b365b8aaa?syn-25a6b1a6=1",
-      "published": "Fri, 18 Dec 2026 20:10:32 GMT",
+      "title": "Is the tech sell-off over?",
+      "link": "https://www.ft.com/content/3ddbd7f4-b1d8-4caa-b22e-88fc77e8cd07?syn-25a6b1a6=1",
+      "published": "Sun, 20 Dec 2026 12:00:01 GMT",
       "source": "Financial Times",
       "source_group": "Financial Times"
     },
     {
-      "title": "Fed's Bowman closely watching inflation for clues on next interest rate move - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc3BLRV9PT2NXMXNkQW5hNEJiYmVjQzQ0bHhLU20yNHVfaFBXSzAwOTQ0bXZmM3RqSi1VNGN1RU5EeUhrOGs4STMzRUNMTnVzN1FZcXJuTnNhOWZueEZBeDJrV2ctMGo1UGhiM2x3R1dLdnRZTHphd0l3SDVBLTRGYlFGTGpVYVRxdmJDMWszR04zMEljWUdUTE9DV09kMlFfaUJnZzB2cVFmZjZXNjRRTA?oc=5",
-      "published": "Wed, 16 Dec 2026 16:06:43 GMT",
-      "source": "Reuters",
-      "source_group": "Reuters"
+      "title": "Lutnick-Backed Rare Earth Firm Warns of Default Risk on US Deal",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-21/lutnick-backed-rare-earth-firm-warns-of-default-risk-on-us-deal",
+      "published": "Mon, 21 Dec 2026 14:39:22 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
     },
     {
-      "title": "Bank of America, others to pay $408 million to US cities in municipal bonds case - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOajJ4M2FMWDBJMHZhcUJBVTJ5bzB0akZwb0pxSmc2bDNENFBnc3RqbFhHZ2VtQ0NMRnJVZXpkX3U1U1BCQldDREROX2RGMkVPOGMyMGxLMWl5TVdNZjQ1d0piWUczVGF4ZTctVE5WblVvTkJkWWhzendTbFdRVWhja0xMc3ZZeWxsTkVBZGwxOGxaRVQ3TC1MWjBJYWNiTFFKMURBT1ExR0szcERUcnFqYk5iRGxvSWVKZnhF?oc=5",
-      "published": "Tue, 15 Dec 2026 17:54:08 GMT",
-      "source": "Reuters",
-      "source_group": "Reuters"
+      "title": "S&P 500 Rises for Fourth Day as Tech Fuels Year-End Rally Hopes",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-21/us-stock-futures-rise-as-megacap-tech-fuels-year-end-rally-hopes",
+      "published": "Mon, 21 Dec 2026 13:48:08 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
     }
   ]
 }
