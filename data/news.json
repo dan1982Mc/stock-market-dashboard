@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 16:27 UTC",
+  "updated_at": "2026-12-21 20:01 UTC",
   "tone": "MIXED",
   "summary": "News is mixed across the main market and macro themes. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
@@ -9,18 +9,18 @@
   ],
   "articles": [
     {
+      "title": "S&P 500 Eyes Best Four-Day Rally Since 2025 as Tech Fuels Gains",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-21/us-stock-futures-rise-as-megacap-tech-fuels-year-end-rally-hopes",
+      "published": "Mon, 21 Dec 2026 13:48:08 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
+    },
+    {
       "title": "Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike - Reuters",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5",
       "published": "Thu, 17 Dec 2026 23:22:57 GMT",
       "source": "Reuters",
       "source_group": "Reuters"
-    },
-    {
-      "title": "Gold Slips as Energy Prices Lift Yields Before US Inflation Data",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-20/gold-steadies-as-traders-track-higher-dollar-ahead-of-key-data",
-      "published": "Sun, 20 Dec 2026 23:44:11 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
     },
     {
       "title": "Is the tech sell-off over?",
@@ -30,16 +30,16 @@
       "source_group": "Financial Times"
     },
     {
-      "title": "Lutnick-Backed Rare Earth Firm Warns of Default Risk on US Deal",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-21/lutnick-backed-rare-earth-firm-warns-of-default-risk-on-us-deal",
-      "published": "Mon, 21 Dec 2026 14:39:22 GMT",
+      "title": "Morgan Stanley’s Wilson Says Path Clear for Robust S&P 500 Rally",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-21/morgan-stanley-s-wilson-says-path-clear-for-robust-s-p-500-rally",
+      "published": "Mon, 21 Dec 2026 19:22:13 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
     {
-      "title": "S&P 500 Rises for Fourth Day as Tech Fuels Year-End Rally Hopes",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-21/us-stock-futures-rise-as-megacap-tech-fuels-year-end-rally-hopes",
-      "published": "Mon, 21 Dec 2026 13:48:08 GMT",
+      "title": "EU Set to Cut Tariffs on Venezuelan Goods as Trade Surges",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-21/eu-set-to-cut-tariffs-on-venezuelan-goods-as-trade-surges",
+      "published": "Mon, 21 Dec 2026 17:49:26 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     }
