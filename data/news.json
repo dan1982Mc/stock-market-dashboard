@@ -1,27 +1,12 @@
 {
-  "updated_at": "2026-12-23 23:39 UTC",
-  "tone": "MIXED",
-  "summary": "News is mixed across the main market and macro themes. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
+  "updated_at": "2026-12-24 14:31 UTC",
+  "tone": "CAUTIOUS / RISK-OFF",
+  "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 2 source groups are used; market indicators remain the primary signal.",
   "sources": [
     "Bloomberg",
-    "Financial Times",
-    "Reuters"
+    "Financial Times"
   ],
   "articles": [
-    {
-      "title": "Gold hits more than three-week low as energy-driven inflation fears lift yields - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
-      "published": "Tue, 22 Dec 2026 19:42:37 GMT",
-      "source": "Reuters",
-      "source_group": "Reuters"
-    },
-    {
-      "title": "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-steady-as-traders-await-key-pce-inflation-print",
-      "published": "Wed, 23 Dec 2026 13:22:28 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
-    },
     {
       "title": "Energy supply shock from Iran war will cast ‘dark and long shadow’, warns IEA",
       "link": "https://www.ft.com/content/26a14a5e-391c-460f-9630-49f12b07bd8d?syn-25a6b1a6=1",
@@ -30,18 +15,35 @@
       "source_group": "Financial Times"
     },
     {
-      "title": "Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5",
-      "published": "Thu, 17 Dec 2026 01:35:34 GMT",
-      "source": "Reuters",
-      "source_group": "Reuters"
+      "title": "Deep-Junk Bond Spreads at Recession Levels Seen as a False Alarm",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-24/deep-junk-bond-spreads-at-recession-levels-seen-as-a-false-alarm",
+      "published": "Thu, 24 Dec 2026 13:00:00 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
     },
     {
-      "title": "Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap",
+      "title": "Latest Oil Market News and Analysis for Dec. 24",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
+      "published": "Wed, 23 Dec 2026 23:10:41 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
+    },
+    {
+      "title": "S&P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap",
       "link": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
       "published": "Wed, 23 Dec 2026 22:23:07 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
+    },
+    {
+      "title": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
+      "link": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1",
+      "published": "Wed, 23 Dec 2026 12:00:07 GMT",
+      "source": "Financial Times",
+      "source_group": "Financial Times"
     }
+  ],
+  "source_warnings": [
+    "Reuters: HTTP Error 429: Too Many Requests"
   ]
 }
