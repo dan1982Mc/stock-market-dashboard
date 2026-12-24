@@ -1,25 +1,19 @@
 {
-  "updated_at": "2026-12-24 14:31 UTC",
+  "updated_at": "2026-12-24 17:30 UTC",
   "tone": "CAUTIOUS / RISK-OFF",
-  "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 2 source groups are used; market indicators remain the primary signal.",
+  "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
     "Bloomberg",
-    "Financial Times"
+    "Financial Times",
+    "Reuters"
   ],
   "articles": [
     {
-      "title": "Energy supply shock from Iran war will cast ‘dark and long shadow’, warns IEA",
-      "link": "https://www.ft.com/content/26a14a5e-391c-460f-9630-49f12b07bd8d?syn-25a6b1a6=1",
-      "published": "Wed, 23 Dec 2026 05:00:12 GMT",
-      "source": "Financial Times",
-      "source_group": "Financial Times"
-    },
-    {
-      "title": "Deep-Junk Bond Spreads at Recession Levels Seen as a False Alarm",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-24/deep-junk-bond-spreads-at-recession-levels-seen-as-a-false-alarm",
-      "published": "Thu, 24 Dec 2026 13:00:00 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
+      "title": "Gold hits more than three-week low as energy-driven inflation fears lift yields - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
+      "published": "Tue, 22 Dec 2026 15:26:13 GMT",
+      "source": "Reuters",
+      "source_group": "Reuters"
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 24",
@@ -29,21 +23,25 @@
       "source_group": "Bloomberg"
     },
     {
-      "title": "S&P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
-      "published": "Wed, 23 Dec 2026 22:23:07 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
-    },
-    {
       "title": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
       "link": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1",
       "published": "Wed, 23 Dec 2026 12:00:07 GMT",
       "source": "Financial Times",
       "source_group": "Financial Times"
+    },
+    {
+      "title": "Stocks edge higher following US-China trade truce extension",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video",
+      "published": "Thu, 24 Dec 2026 16:16:58 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
+    },
+    {
+      "title": "Carlsberg and Pernod chase growth in India with stock market listings",
+      "link": "https://www.ft.com/content/d65ad505-c790-424c-9769-9a9c6ffa8fc4?syn-25a6b1a6=1",
+      "published": "Thu, 24 Dec 2026 06:07:06 GMT",
+      "source": "Financial Times",
+      "source_group": "Financial Times"
     }
-  ],
-  "source_warnings": [
-    "Reuters: HTTP Error 429: Too Many Requests"
   ]
 }
