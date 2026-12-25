@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 17:28 UTC",
+  "updated_at": "2026-12-25 20:20 UTC",
   "tone": "CAUTIOUS / RISK-OFF",
   "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
@@ -14,13 +14,6 @@
       "published": "Tue, 22 Dec 2026 15:26:13 GMT",
       "source": "Reuters",
       "source_group": "Reuters"
-    },
-    {
-      "title": "Rare-Earth Stocks Rebound as Trump Vows to Sign Chip Curbs Bill",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
-      "published": "Thu, 24 Dec 2026 03:02:48 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
     },
     {
       "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
@@ -40,6 +33,13 @@
       "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
       "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
       "published": "Fri, 25 Dec 2026 11:06:16 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
+    },
+    {
+      "title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow",
+      "published": "Fri, 25 Dec 2026 05:08:12 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     }
