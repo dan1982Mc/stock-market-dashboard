@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25 14:25 UTC",
-  "tone": "MIXED",
-  "summary": "News is mixed across the main market and macro themes. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
+  "updated_at": "2026-12-25 17:28 UTC",
+  "tone": "CAUTIOUS / RISK-OFF",
+  "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
     "Bloomberg",
     "Financial Times",
@@ -23,25 +23,25 @@
       "source_group": "Bloomberg"
     },
     {
-      "title": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
-      "link": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1",
-      "published": "Wed, 23 Dec 2026 12:00:07 GMT",
+      "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
+      "link": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
+      "published": "Fri, 25 Dec 2026 14:00:08 GMT",
       "source": "Financial Times",
       "source_group": "Financial Times"
     },
     {
-      "title": "Carlsberg and Pernod chase growth in India with stock market listings",
-      "link": "https://www.ft.com/content/d65ad505-c790-424c-9769-9a9c6ffa8fc4?syn-25a6b1a6=1",
-      "published": "Thu, 24 Dec 2026 06:07:06 GMT",
-      "source": "Financial Times",
-      "source_group": "Financial Times"
+      "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
+      "published": "Fri, 25 Dec 2026 11:10:06 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
     },
     {
-      "title": "Wine investors toast gains after three years in the red",
-      "link": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1",
-      "published": "Fri, 25 Dec 2026 05:00:18 GMT",
-      "source": "Financial Times",
-      "source_group": "Financial Times"
+      "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
+      "published": "Fri, 25 Dec 2026 11:06:16 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
     }
   ]
 }
