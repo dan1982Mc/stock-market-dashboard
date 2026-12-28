@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 17:23 UTC",
+  "updated_at": "2026-12-28 21:18 UTC",
   "tone": "CAUTIOUS / RISK-OFF",
   "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
@@ -9,25 +9,11 @@
   ],
   "articles": [
     {
-      "title": "Gold hits more than three-week low as energy-driven inflation fears lift yields - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
-      "published": "Tue, 22 Dec 2026 15:26:13 GMT",
-      "source": "Reuters",
-      "source_group": "Reuters"
-    },
-    {
       "title": "Hormuz attacks cause ‘catastrophic’ oil spills",
       "link": "https://www.ft.com/content/ffeec70b-fe7a-4521-8ae0-766c4924646f",
       "published": "Sun, 27 Dec 2026 05:00:11 GMT",
       "source": "Financial Times",
       "source_group": "Financial Times"
-    },
-    {
-      "title": "Trump Calls Cuba Strike A Success, Warns Against Retaliation",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-28/trump-calls-cuba-a-strike-success-video",
-      "published": "Mon, 28 Dec 2026 15:52:36 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
     },
     {
       "title": "Rupee, bonds eye quiet end to tumultuous year; oil in focus - Reuters",
@@ -40,6 +26,20 @@
       "title": "S&P 500 Falls on AI Chip Curbs as US Strikes Cuba: Markets Wrap",
       "link": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
       "published": "Sun, 27 Dec 2026 22:04:48 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
+    },
+    {
+      "title": "Operational Questions Emerge on Cuba Strike",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-28/operational-questions-emerge-on-cuba-strike-video",
+      "published": "Mon, 28 Dec 2026 17:42:45 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
+    },
+    {
+      "title": "US Natural Gas Plunges by Most in Nearly a Year on Warm Weather",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-28/us-natural-gas-plunges-by-most-in-10-months-on-warm-forecasts",
+      "published": "Mon, 28 Dec 2026 14:58:45 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     }
