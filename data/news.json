@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 23:20 UTC",
+  "updated_at": "2026-12-28 17:23 UTC",
   "tone": "CAUTIOUS / RISK-OFF",
   "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
@@ -16,30 +16,30 @@
       "source_group": "Reuters"
     },
     {
-      "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
-      "link": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
-      "published": "Fri, 25 Dec 2026 14:00:08 GMT",
+      "title": "Hormuz attacks cause ‘catastrophic’ oil spills",
+      "link": "https://www.ft.com/content/ffeec70b-fe7a-4521-8ae0-766c4924646f",
+      "published": "Sun, 27 Dec 2026 05:00:11 GMT",
       "source": "Financial Times",
       "source_group": "Financial Times"
     },
     {
-      "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
-      "published": "Fri, 25 Dec 2026 11:10:06 GMT",
+      "title": "Trump Calls Cuba Strike A Success, Warns Against Retaliation",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-28/trump-calls-cuba-a-strike-success-video",
+      "published": "Mon, 28 Dec 2026 15:52:36 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
     {
-      "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
-      "published": "Fri, 25 Dec 2026 11:06:16 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
+      "title": "Rupee, bonds eye quiet end to tumultuous year; oil in focus - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGFmN01YUDU5SHNFWnk4NW5fUTNpdE8xRm9BY19qaFVENlBkN19mcUVlTDdmNVE3T0NTT3k2NkJTb1V5RlhpVHhUbVh6TVdBeFJVU19oSzRWazU1R1M4QnRyREF5N216S1BQZ1ItMWEzMUNtU1pzbVozRXppcmlVTmtZMUtjWERnay1EMm9BeUZ6QUh2eDV2QVV3Q21xdjZW?oc=5",
+      "published": "Mon, 28 Dec 2026 01:42:38 GMT",
+      "source": "Reuters",
+      "source_group": "Reuters"
     },
     {
-      "title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow",
-      "published": "Fri, 25 Dec 2026 05:08:12 GMT",
+      "title": "S&P 500 Falls on AI Chip Curbs as US Strikes Cuba: Markets Wrap",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
+      "published": "Sun, 27 Dec 2026 22:04:48 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     }
