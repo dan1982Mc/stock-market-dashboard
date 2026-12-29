@@ -1,8 +1,8 @@
 {
   "version": "2.0.6",
   "mode": "LIVE",
-  "updated_at": "2026-12-24 23:22 UTC",
-  "data_through": "2026-12-24",
+  "updated_at": "2026-12-29 02:13 UTC",
+  "data_through": "2026-12-28",
   "brief": {
     "status": "WARNING",
     "label": "WARNING / MIXED",
@@ -18,24 +18,24 @@
       "percentile_label": "P19",
       "band": {
         "p05": -9.5,
-        "p25": 1.48,
-        "p50": 5.92,
-        "p75": 9.12,
-        "p95": 13.18,
+        "p25": 1.47,
+        "p50": 5.91,
+        "p75": 9.13,
+        "p95": 13.19,
         "p05_label": -9.5,
-        "p95_label": 13.18
+        "p95_label": 13.19
       }
     },
     {
       "name": "US equities",
-      "current": 0.5,
-      "display": "+0.5% vs 200DMA",
-      "detail": "50DMA 7405.7 \u00b7 200DMA 7391.3",
-      "percentile": 21.0,
-      "percentile_label": "P21",
+      "current": 0.3,
+      "display": "+0.3% vs 200DMA",
+      "detail": "50DMA 7399.2 \u00b7 200DMA 7395.1",
+      "percentile": 20.0,
+      "percentile_label": "P20",
       "band": {
         "p05": -8.25,
-        "p25": 1.67,
+        "p25": 1.65,
         "p50": 6.31,
         "p75": 9.68,
         "p95": 13.33,
@@ -52,9 +52,9 @@
       "percentile_label": "P22",
       "band": {
         "p05": -12.96,
-        "p25": -0.66,
+        "p25": -0.67,
         "p50": 4.79,
-        "p75": 8.96,
+        "p75": 8.95,
         "p95": 14.63,
         "p05_label": -12.96,
         "p95_label": 14.63
@@ -70,25 +70,25 @@
       "band": {
         "p05": -12.95,
         "p25": -3.38,
-        "p50": 3.1,
-        "p75": 9.02,
-        "p95": 17.98,
+        "p50": 3.09,
+        "p75": 8.99,
+        "p95": 17.99,
         "p05_label": -12.95,
-        "p95_label": 17.98
+        "p95_label": 17.99
       }
     }
   ],
   "risk": [
     {
       "name": "US volatility (VIX)",
-      "current": 14.8,
-      "display": "14.8",
+      "current": 15.4,
+      "display": "15.4",
       "detail": "30-day option-implied volatility index.",
-      "percentile": 30.0,
-      "percentile_label": "P30",
+      "percentile": 35.0,
+      "percentile_label": "P35",
       "band": {
         "p05": 10.72,
-        "p25": 14.02,
+        "p25": 14.04,
         "p50": 17.13,
         "p75": 21.65,
         "p95": 31.03,
@@ -98,15 +98,15 @@
     },
     {
       "name": "Europe volatility (VSTOXX)",
-      "current": 15.2,
-      "display": "15.2",
+      "current": 16.0,
+      "display": "16.0",
       "detail": "30-day option-implied volatility index.",
-      "percentile": 14.0,
-      "percentile_label": "P14",
+      "percentile": 19.0,
+      "percentile_label": "P19",
       "band": {
         "p05": 13.29,
         "p25": 16.87,
-        "p50": 21.02,
+        "p50": 21.01,
         "p75": 26.66,
         "p95": 42.46,
         "p05_label": 13.29,
@@ -115,16 +115,16 @@
     },
     {
       "name": "Emerging-market volatility (VXEEM)",
-      "current": 25.5,
-      "display": "25.5",
+      "current": 26.4,
+      "display": "26.4",
       "detail": "30-day option-implied volatility index.",
-      "percentile": 73.0,
-      "percentile_label": "P73",
+      "percentile": 77.0,
+      "percentile_label": "P77",
       "band": {
         "p05": 15.61,
         "p25": 18.25,
         "p50": 21.59,
-        "p75": 25.87,
+        "p75": 25.89,
         "p95": 37.08,
         "p05_label": 15.61,
         "p95_label": 37.08
@@ -170,8 +170,8 @@
   "cross_asset": [
     {
       "name": "US 10Y yield",
-      "current": 5.03,
-      "display": "5.03%",
+      "current": 5.04,
+      "display": "5.04%",
       "detail": "Treasury market yield proxy.",
       "percentile": 99.0,
       "percentile_label": "P99",
@@ -187,18 +187,18 @@
     },
     {
       "name": "Gold",
-      "current": 3647.0,
-      "display": "$3,647",
+      "current": 3615.0,
+      "display": "$3,615",
       "detail": "Gold futures price proxy.",
       "percentile": 87.0,
       "percentile_label": "P87",
       "band": {
-        "p05": 1224.5,
-        "p25": 1404.45,
-        "p50": 1830.3,
-        "p75": 2384.25,
+        "p05": 1224.71,
+        "p25": 1406.5,
+        "p50": 1830.8,
+        "p75": 2386.95,
         "p95": 4419.91,
-        "p05_label": 1224.5,
+        "p05_label": 1224.71,
         "p95_label": 4419.91
       }
     }
@@ -206,7 +206,7 @@
   "priced_in": [
     {
       "name": "Equity volatility already priced",
-      "display": "US 14.8 VIX",
+      "display": "US 15.4 VIX",
       "explanation": "Option prices embed near-term volatility; European and emerging-market volatility are shown alongside it."
     },
     {
