@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 18:28 UTC",
+  "updated_at": "2026-12-29 21:40 UTC",
   "tone": "CAUTIOUS / RISK-OFF",
   "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
@@ -9,18 +9,18 @@
   ],
   "articles": [
     {
+      "title": "Treasuries Fall as Cuba Attack Stirs Fiscal, Inflation Angst",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears",
+      "published": "Tue, 29 Dec 2026 03:58:23 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
+    },
+    {
       "title": "Rupee, bonds eye quiet end to tumultuous year; oil in focus - Reuters",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGFmN01YUDU5SHNFWnk4NW5fUTNpdE8xRm9BY19qaFVENlBkN19mcUVlTDdmNVE3T0NTT3k2NkJTb1V5RlhpVHhUbVh6TVdBeFJVU19oSzRWazU1R1M4QnRyREF5N216S1BQZ1ItMWEzMUNtU1pzbVozRXppcmlVTmtZMUtjWERnay1EMm9BeUZ6QUh2eDV2QVV3Q21xdjZW?oc=5",
       "published": "Mon, 28 Dec 2026 01:42:38 GMT",
       "source": "Reuters",
       "source_group": "Reuters"
-    },
-    {
-      "title": "Options Traders Position for Rally in Tech Stocks in Early 2027",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-29/options-traders-position-for-rally-in-tech-stocks-in-early-2027",
-      "published": "Tue, 29 Dec 2026 17:11:52 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
     },
     {
       "title": "Tanker profits soar as freight rates hit records amid conflicts and droughts",
@@ -37,7 +37,7 @@
       "source_group": "Financial Times"
     },
     {
-      "title": "S&P 500 Falls on Google Breach as Bond Yields Rise: Markets Wrap",
+      "title": "S&P 500 Sends ‘Death Cross’ Signal on AI Selloff: Markets Wrap",
       "link": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
       "published": "Mon, 28 Dec 2026 22:17:00 GMT",
       "source": "Bloomberg",
