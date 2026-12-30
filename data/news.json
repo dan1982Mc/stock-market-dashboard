@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 00:08 UTC",
+  "updated_at": "2026-12-30 14:48 UTC",
   "tone": "CAUTIOUS / RISK-OFF",
   "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
@@ -9,18 +9,18 @@
   ],
   "articles": [
     {
-      "title": "Treasuries Fall as Cuba Attack Stirs Fiscal, Inflation Angst",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears",
-      "published": "Tue, 29 Dec 2026 03:58:23 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
-    },
-    {
-      "title": "Upbeat dollar drags rupee to one-month low, forward premiums slide - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNemh3akRGSkUwdmFWZVhkQ3BCTGFJUEtpWDk2NFI3MDVETzFTV3dNU3lxdEhzWTBkLVQ2dGtxZEdmYTRwalBqeUJIQ0V3Zl85XzRQZFp3T0h3TmhQT2t2QndNOHU1Z2V1R3dxQmdmc2FVQ25XMS1BdE9KT0R4UXpQLXp1WGYyc3V2clVTb2VIRVNXNGo5bmUtcjNlc2J3cXM?oc=5",
-      "published": "Mon, 28 Dec 2026 10:06:34 GMT",
+      "title": "Oil prices settle lower, shaking off US strike on Cuba - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
+      "published": "Mon, 28 Dec 2026 16:35:10 GMT",
       "source": "Reuters",
       "source_group": "Reuters"
+    },
+    {
+      "title": "How Cuba Fallout Can Impact US-Canada Tariff Negotiations",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-30/how-cuba-fallout-can-impact-us-canada-tariff-talks-video",
+      "published": "Wed, 30 Dec 2026 14:19:10 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
     },
     {
       "title": "Tanker profits soar as freight rates hit records amid conflicts and droughts",
@@ -30,18 +30,18 @@
       "source_group": "Financial Times"
     },
     {
-      "title": "Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026",
-      "link": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1",
-      "published": "Tue, 29 Dec 2026 01:00:01 GMT",
-      "source": "Financial Times",
-      "source_group": "Financial Times"
+      "title": "Markets in 2026: Bombs, bonds and bots - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Z0pIOVdzYjJmaVJvVWxDUmdvSjRBbDhkR0MzQ0Z0dnJnNlE5MW9NajhHYUNPOTJXaTl0YjhyU3NnbmNjd3JxRmkxTXJGRURVWXRYRUFrdEc2Y2pHa0x6aWFxdkJVem5XUHFkYkhLVV9CcjVNNVBmdEtEWQ?oc=5",
+      "published": "Wed, 30 Dec 2026 12:44:40 GMT",
+      "source": "Reuters",
+      "source_group": "Reuters"
     },
     {
-      "title": "S&P 500 Sends ‘Death Cross’ Signal on AI Selloff: Markets Wrap",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
-      "published": "Mon, 28 Dec 2026 22:17:00 GMT",
-      "source": "Bloomberg",
-      "source_group": "Bloomberg"
+      "title": "Fed minutes to detail debate over inflation, longer-term economic changes - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
+      "published": "Wed, 30 Dec 2026 11:03:44 GMT",
+      "source": "Reuters",
+      "source_group": "Reuters"
     }
   ]
 }
