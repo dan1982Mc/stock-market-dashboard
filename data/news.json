@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 00:20 UTC",
+  "updated_at": "2026-12-31 14:59 UTC",
   "tone": "CAUTIOUS / RISK-OFF",
   "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
@@ -9,39 +9,39 @@
   ],
   "articles": [
     {
-      "title": "Rupee, bonds eye quiet end to tumultuous year; oil in focus - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGFmN01YUDU5SHNFWnk4NW5fUTNpdE8xRm9BY19qaFVENlBkN19mcUVlTDdmNVE3T0NTT3k2NkJTb1V5RlhpVHhUbVh6TVdBeFJVU19oSzRWazU1R1M4QnRyREF5N216S1BQZ1ItMWEzMUNtU1pzbVozRXppcmlVTmtZMUtjWERnay1EMm9BeUZ6QUh2eDV2QVV3Q21xdjZW?oc=5",
-      "published": "Mon, 28 Dec 2026 01:33:00 GMT",
+      "title": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
+      "published": "Thu, 31 Dec 2026 12:16:31 GMT",
       "source": "Reuters",
       "source_group": "Reuters"
     },
     {
-      "title": "Oil Market Braces for 2027 Surplus After a Year Beset by Crises",
+      "title": "Oil Market Braces for Surplus as Year Ends With Fresh Iran Risk",
       "link": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
       "published": "Wed, 30 Dec 2026 23:01:59 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
     {
-      "title": "Oil shocks, AI jitters and a crypto crash — 2026 in charts",
-      "link": "https://www.ft.com/content/55277b24-a341-446d-aaf7-90c57b4c020e?syn-25a6b1a6=1",
-      "published": "Wed, 30 Dec 2026 15:27:47 GMT",
+      "title": "Oil rises as Trump considers new strikes on Iran",
+      "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+      "published": "Thu, 31 Dec 2026 14:44:10 GMT",
       "source": "Financial Times",
       "source_group": "Financial Times"
     },
     {
-      "title": "Bitcoin heads for worst year since FTX collapse over encryption fears",
-      "link": "https://www.ft.com/content/d0437e9e-4a48-422f-8aa9-c0b269c902b7?syn-25a6b1a6=1",
-      "published": "Wed, 30 Dec 2026 05:00:24 GMT",
-      "source": "Financial Times",
-      "source_group": "Financial Times"
-    },
-    {
-      "title": "Dollar Caps Best Year Since 2024 as Investors See More Gains",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-29/dollar-caps-best-year-since-2024-as-investors-bet-on-more-gains",
-      "published": "Tue, 29 Dec 2026 23:57:14 GMT",
+      "title": "US Stocks Slip as Surging Copper, Oil Reignite Inflation Fears",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
+      "published": "Thu, 31 Dec 2026 12:44:18 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
+    },
+    {
+      "title": "Australian shares set for smallest annual gain since 2014 as inflation, rate hikes bite - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbVFKNUdkLV9Day14UEMwWDZ4cXFoYVhXRmdDaElkaFJqSnJDcjlod3B1cENWT3Z2S2ZKT2c3YlVFd015SkVGV0EwemNHV0dkMDdOblF4YlViT2NRd2EwY0pqX2Z6WlpqbUpLVTJJYkJ3UjlMdEZ3WWw4dG1OM2FXSlN6YWlqNVFLbUZDVk5vMEVxbzZEWU5kbXJfd2NTaktVZDdKdHFCLTlwMGJHcG1kQUdPd1pxN3NERnVQQXBEMklzVGRPdElmbWd6eGg?oc=5",
+      "published": "Thu, 31 Dec 2026 00:20:00 GMT",
+      "source": "Reuters",
+      "source_group": "Reuters"
     }
   ]
 }
