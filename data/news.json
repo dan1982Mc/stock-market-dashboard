@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 00:01 UTC",
+  "updated_at": "2027-01-01 15:29 UTC",
   "tone": "CAUTIOUS / RISK-OFF",
   "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
@@ -30,18 +30,18 @@
       "source_group": "Financial Times"
     },
     {
-      "title": "Australian shares set for smallest annual gain since 2014 as inflation, rate hikes bite - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbVFKNUdkLV9Day14UEMwWDZ4cXFoYVhXRmdDaElkaFJqSnJDcjlod3B1cENWT3Z2S2ZKT2c3YlVFd015SkVGV0EwemNHV0dkMDdOblF4YlViT2NRd2EwY0pqX2Z6WlpqbUpLVTJJYkJ3UjlMdEZ3WWw4dG1OM2FXSlN6YWlqNVFLbUZDVk5vMEVxbzZEWU5kbXJfd2NTaktVZDdKdHFCLTlwMGJHcG1kQUdPd1pxN3NERnVQQXBEMklzVGRPdElmbWd6eGg?oc=5",
-      "published": "Thu, 31 Dec 2026 00:20:00 GMT",
-      "source": "Reuters",
-      "source_group": "Reuters"
-    },
-    {
       "title": "Rupee, bonds eye quiet end to tumultuous year; oil in focus - Reuters",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGFmN01YUDU5SHNFWnk4NW5fUTNpdE8xRm9BY19qaFVENlBkN19mcUVlTDdmNVE3T0NTT3k2NkJTb1V5RlhpVHhUbVh6TVdBeFJVU19oSzRWazU1R1M4QnRyREF5N216S1BQZ1ItMWEzMUNtU1pzbVozRXppcmlVTmtZMUtjWERnay1EMm9BeUZ6QUh2eDV2QVV3Q21xdjZW?oc=5",
       "published": "Mon, 28 Dec 2026 01:33:00 GMT",
       "source": "Reuters",
       "source_group": "Reuters"
+    },
+    {
+      "title": "Trump says ‘nothing imminent’ on Iran",
+      "link": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
+      "published": "Fri, 01 Jan 2027 02:55:23 GMT",
+      "source": "Financial Times",
+      "source_group": "Financial Times"
     }
   ]
 }
