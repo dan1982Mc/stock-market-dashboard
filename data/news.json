@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 21:08 UTC",
+  "updated_at": "2027-01-01 00:01 UTC",
   "tone": "CAUTIOUS / RISK-OFF",
   "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
@@ -16,7 +16,7 @@
       "source_group": "Reuters"
     },
     {
-      "title": "Stocks Tumble as Oil Prices Climb on War Fears: Markets Wrap",
+      "title": "Stocks Slide as Oil Surges on Fresh War Worries: Markets Wrap",
       "link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
       "published": "Wed, 30 Dec 2026 22:16:28 GMT",
       "source": "Bloomberg",
@@ -25,7 +25,7 @@
     {
       "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
       "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
-      "published": "Thu, 31 Dec 2026 19:38:25 GMT",
+      "published": "Thu, 31 Dec 2026 23:03:47 GMT",
       "source": "Financial Times",
       "source_group": "Financial Times"
     },
