@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01 21:31 UTC",
-  "tone": "CAUTIOUS / RISK-OFF",
-  "summary": "Multiple independent sources are highlighting meaningful macro or geopolitical risks. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
+  "updated_at": "2027-01-02 00:29 UTC",
+  "tone": "MIXED",
+  "summary": "News is mixed across the main market and macro themes. 5 distinct headlines from 3 source groups are used; market indicators remain the primary signal.",
   "sources": [
     "Bloomberg",
     "Financial Times",
@@ -23,25 +23,25 @@
       "source_group": "Financial Times"
     },
     {
-      "title": "Stocks Slide as Oil Surges on Fresh War Worries",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video",
-      "published": "Thu, 31 Dec 2026 21:42:53 GMT",
+      "title": "Odd Lots: The Story of the Year That Was Overblown",
+      "link": "https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-the-story-of-the-year-that-was-overblown",
+      "published": "Fri, 01 Jan 2027 20:30:26 GMT",
       "source": "Bloomberg",
       "source_group": "Bloomberg"
     },
     {
-      "title": "Rupee, bonds eye quiet end to tumultuous year; oil in focus - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGFmN01YUDU5SHNFWnk4NW5fUTNpdE8xRm9BY19qaFVENlBkN19mcUVlTDdmNVE3T0NTT3k2NkJTb1V5RlhpVHhUbVh6TVdBeFJVU19oSzRWazU1R1M4QnRyREF5N216S1BQZ1ItMWEzMUNtU1pzbVozRXppcmlVTmtZMUtjWERnay1EMm9BeUZ6QUh2eDV2QVV3Q21xdjZW?oc=5",
-      "published": "Mon, 28 Dec 2026 01:33:00 GMT",
-      "source": "Reuters",
-      "source_group": "Reuters"
+      "title": "D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026",
+      "link": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026",
+      "published": "Fri, 01 Jan 2027 15:16:47 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
     },
     {
-      "title": "Trump says ‘nothing imminent’ on Iran",
-      "link": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
-      "published": "Fri, 01 Jan 2027 02:55:23 GMT",
-      "source": "Financial Times",
-      "source_group": "Financial Times"
+      "title": "Odd Lots: What's One Topic That Needs A Deep Dive?",
+      "link": "https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-what-s-one-topic-that-needs-a-deep-dive",
+      "published": "Fri, 01 Jan 2027 14:00:17 GMT",
+      "source": "Bloomberg",
+      "source_group": "Bloomberg"
     }
   ]
 }
