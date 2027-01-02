@@ -1,7 +1,7 @@
 {
   "version": "2.0.6",
   "mode": "LIVE",
-  "updated_at": "2027-01-01 00:04 UTC",
+  "updated_at": "2027-01-02 00:30 UTC",
   "data_through": "2026-12-31",
   "brief": {
     "status": "WARNING",
@@ -187,8 +187,8 @@
     },
     {
       "name": "Gold",
-      "current": 3589.0,
-      "display": "$3,589",
+      "current": 3597.0,
+      "display": "$3,597",
       "detail": "Gold futures price proxy.",
       "percentile": 87.0,
       "percentile_label": "P87",
